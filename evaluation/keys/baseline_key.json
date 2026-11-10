@@ -1,0 +1,48 @@
+{
+  "P-41": {
+    "task": "D3",
+    "source": "evaluation/baseline/raw/D3.md",
+    "writer_model": "grok-4.7-high",
+    "writer_session": "bc-8cb74d6c-8b26-53a1-aa43-a440e9638869"
+  },
+  "P-18": {
+    "task": "D4",
+    "source": "evaluation/baseline/raw/D4.md",
+    "writer_model": "grok-4.7-high",
+    "writer_session": "bc-414f66e3-26e7-5600-bc02-d35fefc8337b"
+  },
+  "P-73": {
+    "task": "D6",
+    "source": "evaluation/baseline/raw/D6.md",
+    "writer_model": "grok-4.7-high",
+    "writer_session": "bc-4f03b38c-3b63-5193-8590-711536d91e33",
+    "note": "最终稿；中间稿评审见 evaluation/reviews/superseded/"
+  },
+  "P-55": {
+    "task": "D5",
+    "source": "evaluation/baseline/raw/D5.md",
+    "writer_model": "grok-4.7-high",
+    "writer_session": "bc-18f6b1bb-73b9-57db-aecf-f5047e0f125d",
+    "note": "终稿。中间稿评审见 evaluation/reviews/superseded/P-55-intermediate.md"
+  },
+  "P-29": {
+    "task": "D2b",
+    "source": "evaluation/baseline/raw/D2b.md",
+    "writer_model": "grok-4.7-high",
+    "writer_session": "bc-e82e10f3-4292-5563-82d4-77a6da39e328",
+    "note": "D2 重复采样，独立会话"
+  },
+  "P-07": {
+    "task": "D1",
+    "source": "evaluation/baseline/raw/D1.md",
+    "writer_model": "grok-4.7-high",
+    "writer_session": "bc-7d532ca8-e84e-5e97-a02a-de22d37f106a"
+  },
+  "P-62": {
+    "task": "D2",
+    "source": "evaluation/baseline/raw/D2.md",
+    "writer_model": "grok-4.7-high",
+    "writer_session": "bc-5b2a53fe-8524-5991-9d32-38876078d733",
+    "note": "D2 首次采样。D2b 为 P-29"
+  }
+}
