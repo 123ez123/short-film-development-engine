@@ -1,8 +1,10 @@
-# Short Film Development Engine v1.2
+# Short Film Development Engine v1.3
 
 一套面向3—15分钟真人、二维、三维、定格及AI写实短片的故事开发 Skill。
 
-v1.2 在 v1.1 的案例检索与原创性审查基础上，新增了真实原创项目压力测试后得到的五项能力：
+当前故事方法版本是 **v1.3**（见 `SKILL.md`）。仓库由 2026 年 7 月的 v1.3 包恢复。原 README 标题写成了 v1.2，那个标签只覆盖下面列出的压力测试增量，不是另一套已完成的 v2.0。
+
+v1.2 增量是在 v1.1 的案例检索与原创性审查基础上，加入真实原创项目压力测试后得到的五项能力：
 
 - 候选差异矩阵，阻止“五个方案其实只是换皮”；
 - 概念淘汰条件，阻止漂亮隐喻掩盖弱剧情；
@@ -13,7 +15,7 @@ v1.2 在 v1.1 的案例检索与原创性审查基础上，新增了真实原创
 ## 文件结构
 
 ```text
-short-film-development-engine-v1.2/
+short-film-development-engine/
 ├── SKILL.md
 ├── README.md
 ├── references/
@@ -68,7 +70,12 @@ python tools/query_case_library.py --keyword "规则 恐怖" --format yaml
 
 ```bash
 python tests/validate_library.py
+python tools/check_story_package.py <故事文件>
 ```
+
+v1.3 在上述能力之外，增加了社会议题、群体对立与平台机制题材的开发协议（`SKILL.md` 附加协议 A）。讨论过的 v2.0 没有实现。
+
+后续迭代记录见 `docs/ITERATION_LOG.md`。独立评审使用 `docs/RUBRIC.md`，不用技能第 17 节的自评分代替。
 
 ## 当前边界
 
