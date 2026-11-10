@@ -37,4 +37,4 @@ cursor-grok-4.6-high 对七篇终稿的第二列是 85、81、83、84、84、86�
 
 ## 第 1 轮
 
-假设是最后一场只改一个已经出现的动作。影子新稿 79 与 84 分裂，自行车新稿 84，对照基线的 80 和 81 没有稳定提高。不采纳。补丁见 `evaluation/rounds/R01/SKILL_v1.4.patch`。详情见 `evaluation/rounds/R01/RESULT.md`。
+假设是最后一场只改一个已经出现的动作。影子新稿 79 与 84 分裂，自行车新稿 84 与 83，对照基线的 80 和 81 没有稳定提高。不采纳。补丁见 `evaluation/rounds/R01/SKILL_v1.4.patch`。详情见 `evaluation/rounds/R01/RESULT.md`。
