@@ -14,6 +14,10 @@ Sundance 的公开短片课程框架包含人物行为、世界与基调、戏�
 
 John August 与 Craig Mazin 在 Scriptnotes 第309期讨论因果、巧合和故事逻辑，指出观众会发现角色只需沟通便能避免整场冲突的漏洞。本项目据此检查角色当时知道什么、能采取哪些普通办法，以及剧本是否展现了拒绝这些办法的可信原因。此检查针对具体因果缺口，允许角色出于已建立的欲望、误判和关系压力作出坏决定。[Scriptnotes 309 — Logic and Gimmickry](https://johnaugust.com/2017/scriptnotes-ep-309-logic-and-gimmickry-transcript)
 
+## 人物目标、转向与个人赌注
+
+Scriptnotes 第279期区分可完成的外部目标与内在欲望，提醒作者不要把情节任务当作心理驱动力，并让欲望在过程中持续可见。第655期讨论人物在具体场景中的诉求、个人赌注及不同冲突形式。项目据此在关键转向前核对既有欲望、当下触发和新选择的代价；这不要求把人物逼到没有其他选项，也不把轻喜剧统一改成生死危机。[Scriptnotes 279 — What Do They Want?](https://johnaugust.com/2016/scriptnotes-ep-279-what-do-they-want-transcript)、[Scriptnotes 655 — Conflict and Stakes Compendium](https://johnaugust.com/2024/scriptnotes-episode-655-conflict-and-stakes-compendium-transcript)
+
 ## 适用边界
 
 来源支持开发方法，未验证本项目的评分阈值。85 分与连续三轮规则是本次工程验收约定。真实观众反应、职业买家判断和影片制作效果均需对应实践证据。

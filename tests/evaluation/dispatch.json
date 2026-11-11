@@ -56,6 +56,22 @@
         "development_production": "/root/judge_p04_produce"
       },
       "internal_reader": null
+    },
+    "round04": {
+      "generation_commit": "2313220",
+      "writers": {
+        "T08": "/root/writer_t08_v17",
+        "T09": "/root/writer_t09_v17"
+      },
+      "reviewers": {
+        "screenwriting": "/root/judge_p05_script",
+        "direction_audience": "/root/judge_p05_direct",
+        "development_production": "/root/judge_p05_produce"
+      },
+      "internal_readers": {
+        "T08": "/root/writer_t08_v17/reader_t08_v17",
+        "T09": "/root/writer_t09_v17/reader_t09_v17"
+      }
     }
   },
   "diagnostics": {

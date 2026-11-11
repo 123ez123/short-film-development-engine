@@ -1,0 +1,136 @@
+{
+  "schema_version": 1,
+  "kind": "candidate",
+  "round": 4,
+  "version": {
+    "path": "version.json",
+    "sha256": "b35f24e243c07bc3ca4d4cb6589790223edb9a703a6876cc028fd858dd1f4557"
+  },
+  "stories": [
+    {
+      "id": "T08",
+      "path": "stories/T08.md",
+      "sha256": "ff5abbd9202a14250f3586df092a069951f9ec389c6b5a2aa53abe0cc1437abc",
+      "brief": {
+        "path": "T08-brief.md",
+        "sha256": "d3f3423690949913dece716eebdf35bbf2b71153c9c204818032556e1324cb53"
+      }
+    },
+    {
+      "id": "T09",
+      "path": "stories/T09.md",
+      "sha256": "881cbd77c6181926f4a965d4ed5be13e230bfb608999379a79c86c49a1a19518",
+      "brief": {
+        "path": "T09-brief.md",
+        "sha256": "006a872e32a5a7634b7243ba0ce345598f94c7b3fc84e8e25cd7a665f2df496f"
+      }
+    }
+  ],
+  "reviews": [
+    {
+      "role": "screenwriting",
+      "path": "reviews/script.json",
+      "sha256": "f6639b37cfe736145fe9595d3a246995132615e396e110e1b31f0a4b157e7828"
+    },
+    {
+      "role": "direction_audience",
+      "path": "reviews/direct.json",
+      "sha256": "0d7fb69d401bfc24f0873df8a8431343800073a3a3a095c99df7f9197f8cd2d5"
+    },
+    {
+      "role": "development_production",
+      "path": "reviews/produce.json",
+      "sha256": "f4bf7bf19e00db8da0c33122fd58414ebaa6a98afad3bc2846fbeec3be11f3e1"
+    }
+  ],
+  "lead": {
+    "name": "root",
+    "constraints": [
+      {
+        "story_id": "T08",
+        "checks": {
+          "runtime": {
+            "passed": true,
+            "evidence": "七段排练、回放、议价与正式录制，动作和停顿可支撑6—8分钟；作者估7分10秒，尚未演员排演。"
+          },
+          "characters": {
+            "passed": true,
+            "evidence": "贺平与柳小满两人，停工信息仅以文字显示，无第三名声演。"
+          },
+          "locations": {
+            "passed": true,
+            "evidence": "所有场次在同一排练室，回放也来自室内拍摄。"
+          },
+          "medium": {
+            "passed": true,
+            "evidence": "真人喜剧，以练功垫、纸杯、椅子和手机构成动作，实际动作需专业排练。"
+          },
+          "prohibitions": {
+            "passed": true,
+            "evidence": "无真实重伤、突然录用或励志演讲，提交成功不等于获选。"
+          },
+          "complete_script": {
+            "passed": true,
+            "evidence": "01—07场完整开发：教学交易、画面冲突、表演困境、合作录制与素材使用协商。"
+          },
+          "originality": {
+            "passed": true,
+            "evidence": "保护杯子的服务习惯、替身拽不存在的夹克、片中教学素材的取景和剪辑形成具体生活动作，有限核查未见标志性复刻。"
+          },
+          "causality": {
+            "passed": true,
+            "evidence": "先拍学生再拍教师的普通方案在03场实际采用，但动作技术与角色表演的差别推动同框合作。两人分别掌握教学能力与素材许可，费用冲突保持。"
+          },
+          "ending_setup": {
+            "passed": true,
+            "evidence": "01场已建立180/300元价差与发布前确认，07场首尾截取保留一镜到底，确认教师出糗段与更正姓名后以费用收尾。"
+          }
+        }
+      },
+      {
+        "story_id": "T09",
+        "checks": {
+          "runtime": {
+            "passed": true,
+            "evidence": "六场检视、逐项比对、拒绝买断、封物与签收，约7分钟可成立，微距展示与停顿仍须排演验证。"
+          },
+          "characters": {
+            "passed": true,
+            "evidence": "仅许静与陈川出镜和说话。"
+          },
+          "locations": {
+            "passed": true,
+            "evidence": "打烊后的珠宝店内柜台及门口，同一店内空间。"
+          },
+          "medium": {
+            "passed": true,
+            "evidence": "真人低成本对峙，微距黑叉与屏幕素材需要可辨识道具和合成控制，不需要新增场景。"
+          },
+          "prohibitions": {
+            "passed": true,
+            "evidence": "无双胞胎、梦境、警方或第三人到场揭底，裸石由开场同一人物同一库存本取出。"
+          },
+          "complete_script": {
+            "passed": true,
+            "evidence": "01—06场含修理物返还、差异确认、交涉升级、原石交还与不恢复信任的离场。"
+          },
+          "originality": {
+            "passed": true,
+            "evidence": "顾客自刻标记同时削弱连续性证明，转为要求记录当前观察与分开封存；有限核查未见标志性复刻。"
+          },
+          "causality": {
+            "passed": true,
+            "evidence": "模糊旧照→调用收件图→相同支架及方向比较→买断被拒→顾客允许记录不确定性并携物离店→店员取出旧石并书面说明。物件的灰盘、支架、盒与纸包转换在正文可追踪。内含物辅助识别的现实依据另见technical-checks.md；未把此戏当成完整司法鉴定。 三评一致指出店员主动交还并签明来源的个人动机不足，负责人认可该信息缺口，保留原低分；其并非已证实的不可能行为，未列硬矛盾。"
+          },
+          "ending_setup": {
+            "passed": true,
+            "evidence": "01场白纸包入库存本、02—03场旧图黑叉先行建立，05场同一位置取出并比对；封盒后原石另封，末句索回替代石未成，控制权未被结尾撤销。"
+          }
+        }
+      }
+    ],
+    "hard_failures": [],
+    "adjudications": [],
+    "disagreements": []
+  }
+}
