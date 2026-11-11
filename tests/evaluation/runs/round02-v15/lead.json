@@ -1,0 +1,30 @@
+{
+  "name": "root",
+  "constraints": [
+    {"story_id": "T04", "checks": {
+      "runtime": {"passed": true, "evidence": "六场设备检查、外出测试、声音转移和次日确认，可支撑6—8分钟。成片时长仍需排练验证。"},
+      "characters": {"passed": true, "evidence": "顾行、林芮两人出镜，电话对方不出镜且话语听不清。"},
+      "locations": {"passed": true, "evidence": "音控间和舞台/侧台两个主要区域，门外不另设可见场景。"},
+      "medium": {"passed": true, "evidence": "空舞台、人声与电器状态承担恐怖，真人双人表演及常规声效可实现。"},
+      "prohibitions": {"passed": true, "evidence": "无梦境死后世界、新增救命能力或纯跳吓结尾。"},
+      "complete_script": {"passed": true, "evidence": "01—06场完整动作对白，次日声音未恢复构成结局代价。"},
+      "originality": {"passed": true, "evidence": "音效确认习惯、取消后的谢幕声与声音转移结合，有限核查未见可举证标志性复刻。"},
+      "causality": {"passed": true, "evidence": "先断电/出门/录音播放测试，再出现真人复说转移，随后顾行主动承担已展示的代价。"},
+      "ending_setup": {"passed": true, "evidence": "真人复说与录音无效在03—04场建立，05场用同样行为转回声音，06场回收日期、三记拍手与取消台词。"}
+    }},
+    {"story_id": "T07", "checks": {
+      "runtime": {"passed": true, "evidence": "八场取杯、视角隐藏、归来取水、转台争夺和实际使用可支撑4—6分钟，动作需要动画节奏实测。"},
+      "characters": {"passed": true, "evidence": "小满与师傅两名主要角色，杯子不拟人。"},
+      "locations": {"passed": true, "evidence": "同一工作室制作区、展架区两个区域，门外不展开。"},
+      "medium": {"passed": true, "evidence": "无对白二维动画，视角遮挡、轮廓错觉与声音构成笑点。"},
+      "prohibitions": {"passed": true, "evidence": "无文字解释、魔法修复、完美新杯、死亡疾病或砸碎解决问题。烧硬陶瓷保持刚性。"},
+      "complete_script": {"passed": true, "evidence": "01—08场具完整行动与结尾，初始展架目标经人物选择改变为继续使用不完美器物。"},
+      "originality": {"passed": true, "evidence": "借杯把的固定视角错觉、转台争取喝水和低杯沿的使用后果有具体表达，有限核查未见标志性复刻。"},
+      "causality": {"passed": true, "evidence": "藏拙误占师傅喝水杯→师傅要取杯使错觉失效→小满主动让杯→接受实物功能限制。"},
+      "ending_setup": {"passed": true, "evidence": "02场低杯沿与狭窄杯把先出现，06—08场溢水、小口喝水和改握杯身都兑现同一物理性质。"}
+    }}
+  ],
+  "hard_failures": [],
+  "adjudications": [],
+  "disagreements": []
+}
