@@ -1,0 +1,14 @@
+{
+  "version": "1.5",
+  "status": "frozen_for_qualification",
+  "fingerprint": "0bd4b2fef5bcfd9cf9d9e1451300e5105cdeff8561b3239c3a1b6afc9a5e8e90",
+  "files": {
+    "SKILL.md": "154570f02d94dc35aa4b5eb9c1eded9e5147b052acaec205a269a5752bfdf397",
+    "references/final-script-state-check.md": "804e7d2206733c661c27881a0016ddf0b21785114ad01e75dcaa05561f9070c0",
+    "references/scene-pressure-and-ending.md": "4dc9ec8f2faa78bb431723b4b159b2354cf5a7634c4bbbe49577a2aeb18c9a0d",
+    "references/short-film-case-library_v1.0.yaml": "0da34fd2eb0415bc47de76db6c6af94811a88e120d34a91a2df3da034bc752c6",
+    "tools/evaluate_iteration.py": "8c631f7a809cbe4f167ab74b786873a28c497c3ac1c3d31be57086363fff2657",
+    "tools/query_case_library.py": "7d0a737055ed4d443f5ef24f41900bfd6ab3945fe64563c57770f20186755f62"
+  },
+  "frozen_at_utc": "2026-11-11T16:32:56.382224+00:00"
+}

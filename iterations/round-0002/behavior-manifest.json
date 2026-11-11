@@ -1,0 +1,18 @@
+{
+  "sequence": 2,
+  "mode": "behavior_development",
+  "source_commit": "11d6d126b7effe514f10661894826d54dd3c204f",
+  "candidate_version": "1.5",
+  "candidate_fingerprint": "0bd4b2fef5bcfd9cf9d9e1451300e5105cdeff8561b3239c3a1b6afc9a5e8e90",
+  "behavior_requests": 7,
+  "observed_expected_matches": 7,
+  "qualified_story_round": false,
+  "runtime_python": "3.10.11",
+  "pyyaml": "6.0.2",
+  "raw_outputs": [
+    "behavior/routing.md",
+    "behavior/state.md"
+  ],
+  "immutable_prior_stories": "round-0001冻结核验通过",
+  "model": "inherited; precise model id not exposed"
+}
