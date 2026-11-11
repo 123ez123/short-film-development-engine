@@ -1,0 +1,38 @@
+{
+  "mode": "development",
+  "sequence": 1,
+  "candidate_fingerprint": "72114853200669a3361583936564fde1940be10b15d55767aee15a12ff940776",
+  "stories": [
+    {
+      "id": "S01",
+      "version": "baseline",
+      "brief_id": "T01",
+      "pair_id": "P01",
+      "source": "stories/writer-a/screenplay.md"
+    },
+    {
+      "id": "S02",
+      "version": "baseline",
+      "brief_id": "T01",
+      "pair_id": "P02",
+      "source": "stories/writer-b/screenplay.md"
+    },
+    {
+      "id": "S03",
+      "version": "candidate",
+      "brief_id": "T01",
+      "pair_id": "P01",
+      "source": "stories/writer-c/screenplay.md"
+    },
+    {
+      "id": "S04",
+      "version": "candidate",
+      "brief_id": "T01",
+      "pair_id": "P02",
+      "source": "stories/writer-d/screenplay.md"
+    }
+  ],
+  "unresolved_issues": [],
+  "candidate_behavior_regression": false,
+  "note": "同题开发复测，不计入三轮正式验收；配对在评分前按作者序号固定。"
+}

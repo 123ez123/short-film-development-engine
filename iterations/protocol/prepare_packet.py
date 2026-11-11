@@ -7,6 +7,7 @@ import hashlib
 import json
 from pathlib import Path
 import random
+import re
 import shutil
 
 
@@ -22,7 +23,9 @@ def main() -> None:
     # 仅随机呈现顺序。身份与版本只留在负责人清单，评审输入不含这些字段。
     order = manifest['stories'].copy()
     random.Random(args.seed).shuffle(order)
-    view = {'stories': [], 'pairs': [], 'presentation_seed': args.seed}
+    view = {'stories': [], 'pairs': [], 'presentation_seed': args.seed,
+            'timing_addenda': str(packet / 'timing-addenda.json')}
+    timing = {'scope': '冻结原始交付中的时长章节逐字摘录；估计不等于演员实测，不补充剧情。', 'stories': []}
     pairs: dict[str, list[str]] = {}
     for story in order:
         source = (folder / story['source']).resolve()
@@ -41,6 +44,21 @@ def main() -> None:
             'brief': str(folder / 'briefs' / f"{story['brief_id']}.md"),
             'sha256': hashlib.sha256(source.read_bytes()).hexdigest(),
         })
+        production = source.parent / 'production.md'
+        if production.is_file():
+            body = production.read_text()
+            headings = list(re.finditer(r'^## .+$', body, re.M))
+            excerpts = []
+            for index, heading in enumerate(headings):
+                if '时长' in heading.group() or '估时' in heading.group():
+                    end = headings[index + 1].start() if index + 1 < len(headings) else len(body)
+                    excerpts.append(body[heading.start():end])
+            timing['stories'].append({
+                'story_id': story['id'],
+                'timing_text': '\n'.join(excerpts),
+                'frozen_source_sha256': hashlib.sha256(production.read_bytes()).hexdigest(),
+                'section_found': bool(excerpts),
+            })
         if story.get('pair_id'):
             pairs.setdefault(story['pair_id'], []).append(story['id'])
     for pair_id, ids in sorted(pairs.items()):
@@ -52,6 +70,7 @@ def main() -> None:
     if target.exists() and target.read_text() != serialized:
         raise ValueError('已有评审输入不同。新一批评审必须使用新目录。')
     target.write_text(serialized)
+    (packet / 'timing-addenda.json').write_text(json.dumps(timing, ensure_ascii=False, indent=2) + '\n')
     print(target)
 
 

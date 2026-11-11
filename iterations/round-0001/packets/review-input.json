@@ -1,0 +1,49 @@
+{
+  "stories": [
+    {
+      "id": "S04",
+      "script": "/Users/ez/Documents/Codex/2026-11-11/q/work/short-film-development-engine/iterations/round-0001/packets/S04.md",
+      "brief_id": "T01",
+      "brief": "/Users/ez/Documents/Codex/2026-11-11/q/work/short-film-development-engine/iterations/round-0001/briefs/T01.md",
+      "sha256": "8a01285a4ff4470dc805cbd27af2e0fff827cb08501f07d4d474d911e2fe104e"
+    },
+    {
+      "id": "S01",
+      "script": "/Users/ez/Documents/Codex/2026-11-11/q/work/short-film-development-engine/iterations/round-0001/packets/S01.md",
+      "brief_id": "T01",
+      "brief": "/Users/ez/Documents/Codex/2026-11-11/q/work/short-film-development-engine/iterations/round-0001/briefs/T01.md",
+      "sha256": "45752414a5e42197a1e22fa288ffd860619265103fd91b4d2a04556fe78d6206"
+    },
+    {
+      "id": "S03",
+      "script": "/Users/ez/Documents/Codex/2026-11-11/q/work/short-film-development-engine/iterations/round-0001/packets/S03.md",
+      "brief_id": "T01",
+      "brief": "/Users/ez/Documents/Codex/2026-11-11/q/work/short-film-development-engine/iterations/round-0001/briefs/T01.md",
+      "sha256": "dee91faa4af5f0ef27b7ac368a01dfe36188dce1852ea50b0baa1b40b317d1f8"
+    },
+    {
+      "id": "S02",
+      "script": "/Users/ez/Documents/Codex/2026-11-11/q/work/short-film-development-engine/iterations/round-0001/packets/S02.md",
+      "brief_id": "T01",
+      "brief": "/Users/ez/Documents/Codex/2026-11-11/q/work/short-film-development-engine/iterations/round-0001/briefs/T01.md",
+      "sha256": "888c617cb5dd73fd9dff8b8e96748ea321cdae0aa8f57aa8ffb5fe6a1857b802"
+    }
+  ],
+  "pairs": [
+    {
+      "pair_id": "P01",
+      "story_ids": [
+        "S01",
+        "S03"
+      ]
+    },
+    {
+      "pair_id": "P02",
+      "story_ids": [
+        "S04",
+        "S02"
+      ]
+    }
+  ],
+  "presentation_seed": 416283
+}

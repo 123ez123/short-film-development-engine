@@ -1,0 +1,22 @@
+{
+  "algorithm": "sha256",
+  "files": {
+    "packets/S01.md": "45752414a5e42197a1e22fa288ffd860619265103fd91b4d2a04556fe78d6206",
+    "packets/S02.md": "888c617cb5dd73fd9dff8b8e96748ea321cdae0aa8f57aa8ffb5fe6a1857b802",
+    "packets/S03.md": "dee91faa4af5f0ef27b7ac368a01dfe36188dce1852ea50b0baa1b40b317d1f8",
+    "packets/S04.md": "8a01285a4ff4470dc805cbd27af2e0fff827cb08501f07d4d474d911e2fe104e",
+    "stories/writer-a/development.md": "019db5a861e7c8dfca69d7765b88b78db9579f625d2d70fd27c102db679c5668",
+    "stories/writer-a/production.md": "bcb008773e686279d7e7763ed47c91e1802c334d62398de6dab2161e785337ca",
+    "stories/writer-a/screenplay.md": "45752414a5e42197a1e22fa288ffd860619265103fd91b4d2a04556fe78d6206",
+    "stories/writer-b/development.md": "02af4cdbead67acb858c2194d18aa61a9c9ce73b24a4e31c37e5b52aa3d9e187",
+    "stories/writer-b/production.md": "b3c4c68a285cd2adcc6007be91002e7b0d33808d410363d541c746ede0204d2f",
+    "stories/writer-b/screenplay.md": "888c617cb5dd73fd9dff8b8e96748ea321cdae0aa8f57aa8ffb5fe6a1857b802",
+    "stories/writer-c/development.md": "410ee037754febf92617503091e91b15b87f43415795c7eeaca525eafadeb1fa",
+    "stories/writer-c/production.md": "413f19bdffc2519286c26945679afe2d6c10b3b2a6c8794dfa284057df2c6055",
+    "stories/writer-c/screenplay.md": "dee91faa4af5f0ef27b7ac368a01dfe36188dce1852ea50b0baa1b40b317d1f8",
+    "stories/writer-d/development.md": "1ecfd77a70ec30d7b265c9f01c6a7c54b6cd500441a15b3bb301af780552f1ab",
+    "stories/writer-d/production.md": "8f4dfeb7d6db9aec20dd58a8b6acc9623703a6b217379a0da7e06cdf63d888d5",
+    "stories/writer-d/screenplay.md": "8a01285a4ff4470dc805cbd27af2e0fff827cb08501f07d4d474d911e2fe104e"
+  },
+  "schema_version": 1
+}

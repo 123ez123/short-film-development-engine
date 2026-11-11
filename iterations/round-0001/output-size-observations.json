@@ -1,0 +1,34 @@
+[
+  {
+    "story_id": "S01",
+    "file_han_character_counts": {
+      "production.md": 4411,
+      "development.md": 5792,
+      "screenplay.md": 2963
+    }
+  },
+  {
+    "story_id": "S02",
+    "file_han_character_counts": {
+      "production.md": 2414,
+      "development.md": 4289,
+      "screenplay.md": 3019
+    }
+  },
+  {
+    "story_id": "S03",
+    "file_han_character_counts": {
+      "production.md": 4461,
+      "development.md": 6508,
+      "screenplay.md": 2546
+    }
+  },
+  {
+    "story_id": "S04",
+    "file_han_character_counts": {
+      "production.md": 3628,
+      "development.md": 4879,
+      "screenplay.md": 2636
+    }
+  }
+]

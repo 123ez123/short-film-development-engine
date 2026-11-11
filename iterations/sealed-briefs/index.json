@@ -1,0 +1,55 @@
+{
+  "version": 1,
+  "status": "sealed",
+  "source_note": "九题均为原创测试设计；题材组合是命题取舍，不是市场研究结论。未提供标准故事、高潮、结尾或评分目标。",
+  "groups": [
+    {
+      "id": "G01",
+      "brief_ids": [
+        "Q01",
+        "Q02",
+        "Q03"
+      ],
+      "design_rationale": "组合真人对话、低对白三维动画与真人规则悬疑；分别提供日常协商、轻快冒险和紧张判断的创作空间。叙事难点覆盖现场对话与行动结合、身体差异产生可见因果、有限信息与既定规则的一致性。"
+    },
+    {
+      "id": "G02",
+      "brief_ids": [
+        "Q04",
+        "Q05",
+        "Q06"
+      ],
+      "design_rationale": "组合真人家庭情感、低对白二维动画与真人职场喜剧；声音、光线和普通物品分别成为可制作的现场条件。叙事难点覆盖共同活动中的情绪、无说明对白的空间关系、有限人物物件推动的喜剧变化。"
+    },
+    {
+      "id": "G03",
+      "brief_ids": [
+        "Q07",
+        "Q08",
+        "Q09"
+      ],
+      "design_rationale": "组合真人双主角关系、低对白三维应急悬念与真人极简科幻；情感、物理行动和主观体验形成不同表达条件。叙事难点覆盖当下行动与往事理解的关系、可见故障的连续因果、有限设定下的体验分歧。"
+    }
+  ],
+  "shared_constraints": {
+    "language": "中文",
+    "audience": "18岁以上成年人",
+    "distribution": "网络平台横屏完整短片",
+    "main_characters": "2—3名",
+    "locations": "1—3个",
+    "duration_options_minutes": [
+      "4—6",
+      "5—7",
+      "7—9"
+    ],
+    "duration_evidence": "交付时逐段估计并给出依据，不冒充实测",
+    "deliverables": [
+      "development.md",
+      "screenplay.md",
+      "production.md"
+    ],
+    "candidate_count": "3—5，自主选择",
+    "independence": "仅按现有Skill独立生成，不看其他作者作品或评审",
+    "freeze": "交付后冻结"
+  }
+}
