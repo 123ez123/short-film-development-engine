@@ -1,0 +1,10 @@
+{
+  "algorithm": "sha256",
+  "files": {
+    "packets/S01.md": "45752414a5e42197a1e22fa288ffd860619265103fd91b4d2a04556fe78d6206",
+    "packets/S02.md": "888c617cb5dd73fd9dff8b8e96748ea321cdae0aa8f57aa8ffb5fe6a1857b802",
+    "stories/S01.md": "45752414a5e42197a1e22fa288ffd860619265103fd91b4d2a04556fe78d6206",
+    "stories/S02.md": "888c617cb5dd73fd9dff8b8e96748ea321cdae0aa8f57aa8ffb5fe6a1857b802"
+  },
+  "schema_version": 1
+}

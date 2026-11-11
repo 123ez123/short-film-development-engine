@@ -1,0 +1,9 @@
+{
+  "version": "1.3",
+  "source_commit": "09437051d1ea747555c0c78b7c6bab2c6f0a85d8",
+  "files": {
+    "SKILL.md": "1bfb4fcc9f68892beb1208ef30a851d780b8d2c2f8eaadd14b4236ef67e35697",
+    "references/short-film-case-library_v1.0.yaml": "0da34fd2eb0415bc47de76db6c6af94811a88e120d34a91a2df3da034bc752c6",
+    "tools/query_case_library.py": "39b666f726f5635846afacc136121c3969b5a4eefc61acd29cac4173c0167f0b"
+  }
+}

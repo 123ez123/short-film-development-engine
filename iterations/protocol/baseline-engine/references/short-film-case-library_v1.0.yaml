@@ -1,0 +1,1820 @@
+library_name: Short Film Case Library
+library_name_zh: 短片故事案例知识库
+version: '1.0'
+language: zh-CN
+purpose: 供 Short Film Development Engine 按需检索。记录的是可复用的叙事机制与制作判断，不是供模型复刻的剧情模板。
+editorial_notice:
+- year、creator、award、official_source 等元数据尽量依据片方、学院、电影节或官方发布页面核验。
+- dramatic_engine、emotional_curve、reusable_principles 等字段属于编剧分析与编辑判断，不代表创作者本人对作品的解释。
+- 不得仅凭一个案例生成新故事；默认至少交叉检索三个表面元素不同的案例。
+- 不得复制标志性道具、身份揭露、事件顺序、结局惩罚或可被一句话识别的核心桥段。
+retrieval_fields:
+  recommended_filters:
+  - medium
+  - runtime_band
+  - genre
+  - primary_engine
+  - emotion_targets
+  - dialogue_level
+  - production_profile.ai_feasibility
+  recommended_return_count: 3-5
+  must_read_fields:
+  - reusable_principles
+  - anti_copy_boundary
+  - ending_function
+  - escalation_pattern
+  - production_profile
+  internal_only_fields:
+  - source_urls
+  - editorial_confidence
+cases:
+- id: LA-001
+  title_en: The Black Hole
+  title_zh: 黑洞
+  year: 2008
+  medium: live_action_vfx
+  runtime_band: under_5_min
+  country_or_region: United Kingdom
+  creator:
+  - Philip Sansom
+  - Olly Williams
+  recognition:
+  - Virgin Media Awards 2008 Grand Prize
+  genre:
+  - dark_comedy
+  - high_concept
+  - fantasy
+  dialogue_level: none_or_minimal
+  primary_engine: E01_abnormal_tool_backfire
+  secondary_engine: E13_repeated_routine_shift
+  premise_function: 把一个违反物理规则的工具放进极普通的加班办公室，让每一次成功试用都成为下一次越界的理由。
+  dramatic_question: 一个疲惫的职员会把这项意外能力用到什么程度，他是否会在越界前停下？
+  protagonist_goal: 先获得便利，随后迅速转为取得更多物质利益。
+  false_strategy_or_blind_spot: 把连续成功误认为没有代价，也把工具视为完全受自己控制。
+  rule_or_constraint: 纸面黑洞可令手穿过实体表面；纸张本身仍是脆弱、可移动的物体。
+  escalation_pattern:
+  - 无意发现
+  - 低风险验证
+  - 拿取小物品
+  - 把能力用于直接获利
+  - 扩大到整个人进入
+  - 承载能力的纸张脱离原位
+  turning_point: 主角从测试异常，转为主动把异常用于偷取高价值物品。
+  climax_choice: 他选择把身体送入保险柜，而不是满足于隔空取物。
+  ending_function:
+  - ironic_backfire
+  - causal_closure
+  - black_comedy_sting
+  emotional_curve:
+  - 疲倦
+  - 好奇
+  - 快感
+  - 贪念
+  - 紧张
+  - 讽刺性惊愕
+  visual_hook: 一张印着纯黑圆洞的普通复印纸贴在现实物体表面。
+  medium_advantage:
+  - 真人办公室提供现实锚点
+  - 只需一个核心VFX即可制造超现实反差
+  - 演员的贪念升级可通过动作而非对白完成
+  virality_triggers:
+  - 一句话可复述
+  - 规则展示直观
+  - 三段式升级
+  - 结尾惩罚简洁
+  - 跨语言理解
+  production_profile:
+    character_load: one_primary
+    location_load: single_office
+    asset_complexity: low_with_one_vfx_rule
+    performance_dependency: medium
+    dialogue_lipsync_risk: none
+    ai_feasibility: high
+    main_generation_risks:
+    - 纸张与洞口空间连续性
+    - 手臂穿透遮挡
+    - 重复使用时规则一致
+  reusable_principles:
+  - 先用最低风险动作教会观众规则，再让人物自己把规则推向危险用途。
+  - 升级动力来自前一次成功给予的奖励，而非外部反派突然逼迫。
+  - 反噬必须使用早已出现的物理属性或限制。
+  - 高概念短片可以把人物弧光压缩为一连串越来越不可撤回的选择。
+  anti_copy_boundary:
+  - 不要再使用可贴在墙面的穿透入口。
+  - 不要沿用零食或自动售货机到保险柜再被困的升级顺序。
+  - 不要把结局写成主角被同一入口吞掉或锁住。
+  - 若使用异常工具，必须改变利益机制、人物欲望和高潮选择三层以上。
+  best_for_prompts:
+  - 极简高概念
+  - 黑色幽默
+  - 单场景无对白
+  - 异常规则设计
+  weak_imitation_symptoms:
+  - 只是把黑洞换成传送门、魔法贴纸或万能钥匙
+  - 人物除贪婪外没有具体生活
+  - 最后机械地让能力杀死主人
+  editorial_confidence: high
+  source_urls:
+  - https://vimeo.com/70751621
+- id: LA-002
+  title_en: Cargo
+  title_zh: 负重前行
+  year: 2013
+  medium: live_action_makeup_vfx
+  runtime_band: 5_to_10_min
+  country_or_region: Australia
+  creator:
+  - Yolanda Ramke
+  - Ben Howling
+  recognition:
+  - Viral online short; official creator page reports 21M+ YouTube views
+  - Expanded into a feature film
+  genre:
+  - zombie
+  - survival
+  - family_drama
+  dialogue_level: minimal
+  primary_engine: E05_countdown_sacrifice
+  secondary_engine: E06_ordinary_task_hidden_relationship
+  premise_function: 利用观众熟悉的僵尸感染倒计时，把类型片威胁转化为父亲为婴儿设计最后一段安全旅程。
+  dramatic_question: 一个即将失去人性的父亲，能否在失控前把婴儿送到安全的人手中？
+  protagonist_goal: 在自己变异前让婴儿继续活下去。
+  false_strategy_or_blind_spot: 不存在传统意义的错误信念；核心是他必须接受自己无法被救，只能把剩余控制力变成孩子的生存工具。
+  rule_or_constraint: 感染不可逆，身体与意识持续恶化；婴儿无法自行移动或理解危险。
+  escalation_pattern:
+  - 确认伴侣死亡与自身感染
+  - 寻找可利用的物件
+  - 把婴儿固定在背后
+  - 用诱饵引导变异后的身体向前
+  - 靠声音与标记让幸存者发现婴儿
+  turning_point: 他不再寻找自身逃生办法，而是开始设计自己变异后仍能执行的路径。
+  climax_choice: 主动把未来失控的身体改造成运输工具，即使这意味着孩子最后面对的是已经非人的父亲。
+  ending_function:
+  - sacrifice_payoff
+  - genre_reframing
+  - emotional_release
+  emotional_curve:
+  - 危险
+  - 绝望
+  - 冷静筹划
+  - 持续焦虑
+  - 悲壮
+  - 悲伤中的希望
+  visual_hook: 婴儿绑在父亲背后，父亲面前悬着诱饵，身体即将变异却仍被计划驱动。
+  medium_advantage:
+  - 真人妆效使身体倒计时具体可感
+  - 婴儿与父亲的真实尺度增加脆弱感
+  - 荒野实景强化孤立与路径概念
+  virality_triggers:
+  - 类型反差
+  - 无须大量世界观说明
+  - 明确倒计时
+  - 牺牲性结尾
+  - 高辨识度终局画面
+  production_profile:
+    character_load: one_primary_plus_infant_and_small_support
+    location_load: few_outdoor_locations
+    asset_complexity: medium_makeup_props
+    performance_dependency: high_physical
+    dialogue_lipsync_risk: low
+    ai_feasibility: medium
+    main_generation_risks:
+    - 婴儿安全与一致性
+    - 感染妆效渐变
+    - 背负装置连续性
+    - 荒野行进方向
+  reusable_principles:
+  - 倒计时必须同时损害主角、又被主角转化为完成任务的资源。
+  - 类型设定只保留观众必须知道的规则，把篇幅让给具体行动。
+  - 牺牲不是站着等死，而是设计一个即使自己失控仍能奏效的方案。
+  - 高潮的感动来自智慧、劳动和选择，而不是配乐宣布悲伤。
+  anti_copy_boundary:
+  - 不要再使用被咬父亲背婴儿、肉诱饵引路的组合。
+  - 不要把任何灾难题材都写成父亲变怪物前送孩子。
+  - 可借鉴的是‘把不可逆恶化转为任务工具’，而非僵尸外壳。
+  best_for_prompts:
+  - 倒计时
+  - 灾难中的亲情
+  - 类型反转
+  - 低对白动作叙事
+  weak_imitation_symptoms:
+  - 只换成病毒、机器人感染或狼人化
+  - 结尾依旧由陌生人捡到孩子
+  - 主角没有设计过程，只有牺牲姿态
+  editorial_confidence: high
+  source_urls:
+  - https://www.yolandaramke.com/team-3
+  - https://vimeo.com/56629974
+- id: LA-003
+  title_en: Lights Out
+  title_zh: 关灯后
+  year: 2013
+  medium: live_action_horror
+  runtime_band: under_5_min
+  country_or_region: Sweden
+  creator:
+  - David F. Sandberg
+  - Lotta Losten
+  recognition:
+  - Who's There Film Challenge - Best Director
+  - FANT Bilbao 2014 - Best Short
+  - Expanded into a feature film
+  genre:
+  - horror
+  - supernatural
+  - rule_based
+  dialogue_level: none
+  primary_engine: E08_rule_horror
+  secondary_engine: E13_repeated_routine_shift
+  premise_function: 用开灯与关灯这一人人理解的动作，建立一个只在黑暗中可见并移动的威胁。
+  dramatic_question: 人物能否利用光源规则保持安全，还是每一种临时安全办法都会暴露新的缺口？
+  protagonist_goal: 确认异常后安全度过夜晚。
+  false_strategy_or_blind_spot: 以为只要掌握开关，就掌握了怪物存在与否。
+  rule_or_constraint: 黑暗让实体出现或接近，光线令其不可见；但光源可靠性和规则边界并不完全掌握。
+  escalation_pattern:
+  - 远距离发现
+  - 反复开关验证
+  - 退回房间
+  - 固定灯光制造安全区
+  - 灯源或空间安全被破坏
+  - 床边最后揭示
+  turning_point: 测试从‘我看到了什么’转为‘它是否会主动追随并利用黑暗接近’。
+  climax_choice: 人物把自己置于看似最安全的光线与被窝中，却未能解决规则漏洞。
+  ending_function:
+  - rule_gap_reveal
+  - jump_scare_payoff
+  - threat_expansion
+  emotional_curve:
+  - 疑惑
+  - 确认恐惧
+  - 控制感
+  - 控制感崩塌
+  - 屏息
+  - 惊吓
+  visual_hook: 同一走廊在开灯时为空、关灯时出现固定人形轮廓。
+  medium_advantage:
+  - 真人住宅让观众把恐惧投射到自己的夜间习惯
+  - 光线切换天然承担剪辑和显隐特效
+  - 有限空间能精准控制视线
+  virality_triggers:
+  - 两秒可理解的恐怖规则
+  - 参与式观看
+  - 低成本高效果
+  - 容易被模仿与讨论
+  - 结尾强刺激
+  production_profile:
+    character_load: one_primary_one_entity
+    location_load: single_home
+    asset_complexity: low
+    performance_dependency: medium_physical
+    dialogue_lipsync_risk: none
+    ai_feasibility: high
+    main_generation_risks:
+    - 实体位置跨开关保持逻辑
+    - 光线状态连续性
+    - 暗部可读性
+    - 避免随机怪物变形
+  reusable_principles:
+  - 恐怖规则应由人物主动测试，而不是旁白解释。
+  - 每次安全措施先奏效，再暴露更深一层缺口。
+  - 最有效的威胁可以绑定日常动作，让观众看完后继续在现实中想起它。
+  - 怪物不必拥有复杂背景，短片重点是交互规则与视觉预期。
+  anti_copy_boundary:
+  - 不要再写只在关灯时出现的长发人形。
+  - 不要复制走廊开关反复测试、胶带固定开关、床边终吓等动作链。
+  - 新规则恐怖必须选择新的日常行为、新漏洞和新的安全错觉。
+  best_for_prompts:
+  - 极简恐怖
+  - 规则测试
+  - 单宅场景
+  - 无对白
+  weak_imitation_symptoms:
+  - 怪物只是换了造型但仍怕光
+  - 规则为结尾随时改变
+  - 只有跳吓没有人物解决问题的尝试
+  editorial_confidence: high
+  source_urls:
+  - https://www.youtube.com/watch?v=FUQhNGEu2KA
+  - https://vimeo.com/82920243
+- id: LA-004
+  title_en: Skin
+  title_zh: 肤色
+  year: 2018
+  medium: live_action_drama
+  runtime_band: 15_to_25_min
+  country_or_region: United States
+  creator:
+  - Guy Nattiv
+  - Jaime Ray Newman
+  recognition:
+  - Academy Award winner - Best Live Action Short Film
+  genre:
+  - social_drama
+  - revenge
+  - tragedy
+  dialogue_level: medium
+  primary_engine: E02_false_belief_closed_loop
+  secondary_engine: E04_information_reframe
+  premise_function: 让一个以肤色制造暴力的人被迫进入自己仇恨体系所针对的外观身份，并让他教给家人的偏见完成最后后果。
+  dramatic_question: 当施暴者失去原有身份标记时，他能否从自己传播的仇恨规则中被认出和赦免？
+  protagonist_goal: 前段维持群体地位与种族权力；后段逃回家并让家人认出自己。
+  false_strategy_or_blind_spot: 相信外表足以决定威胁与归属，并把这一判断方式教给孩子。
+  rule_or_constraint: 外观身份发生不可逆改变；家庭成员只能依据远处视觉与既有偏见判断闯入者。
+  escalation_pattern:
+  - 展示家庭内部正常感与暴力价值观共存
+  - 公共场所冲突升级为群体殴打
+  - 对方实施身体身份惩罚
+  - 主角逃回熟悉空间
+  - 家庭依据他建立的识别逻辑采取暴力
+  turning_point: 主角从掌握群体权力的施暴者，变成无法用语言和外观证明身份的人。
+  climax_choice: 严格说高潮更接近不可逆后果而非道德成长选择；他试图进入自己的家，但此前价值观已剥夺他被识别的可能。
+  ending_function:
+  - tragic_irony
+  - belief_system_closure
+  - shock
+  emotional_curve:
+  - 不安
+  - 愤怒与厌恶
+  - 报复性恐惧
+  - 求生
+  - 误认
+  - 残酷余震
+  visual_hook: 一个熟悉自己家门的人，拥有家人最恐惧的外表，却无法证明自己是谁。
+  medium_advantage:
+  - 真人肤色与面孔是剧情机制而非装饰
+  - 家庭表演需要矛盾的亲密与暴力共存
+  - 现实社会背景提升道德冲击
+  virality_triggers:
+  - 强社会议题
+  - 身份逆转
+  - 高冲击结尾
+  - 道德争议
+  - 可讨论性高
+  production_profile:
+    character_load: ensemble
+    location_load: multiple_real_locations
+    asset_complexity: high_makeup_and_crowd
+    performance_dependency: very_high
+    dialogue_lipsync_risk: medium
+    ai_feasibility: low_to_medium
+    main_generation_risks:
+    - 敏感身份呈现
+    - 全身化妆连续性
+    - 群体暴力调度
+    - 儿童与枪械场面
+    - 避免把复杂议题简化成报应爽感
+  reusable_principles:
+  - 最强的讽刺闭环，是人物被自己建立并传给他人的判断体系伤害。
+  - 先展示反派在家庭中的人性面，能让后果更复杂，但不能为暴力开脱。
+  - 社会寓言的结局必须回收早先的教育、语言或行为，而不是天降报应。
+  - 身份反转应服务于人物信念的后果，而不是只追求猎奇。
+  anti_copy_boundary:
+  - 不要复制白人被全身纹成黑色并被家人枪杀的核心桥段。
+  - 不要把任何歧视故事都写成施暴者物理变成被歧视群体。
+  - 涉及种族、性别、残障等身份时，必须避免把受害身份本身表现成惩罚。
+  best_for_prompts:
+  - 错误信念闭环
+  - 社会寓言
+  - 悲剧讽刺
+  - 家庭价值观后果
+  weak_imitation_symptoms:
+  - 坏人变成自己讨厌的人
+  - 复杂议题被压成简单复仇
+  - 结局只有震惊却无因果回收
+  editorial_confidence: high
+  source_urls:
+  - https://www.oscars.org/oscars/ceremonies/2019/U--Z
+- id: LA-005
+  title_en: Timecode
+  title_zh: 时间代码
+  year: 2016
+  medium: live_action_dance
+  runtime_band: 10_to_15_min
+  country_or_region: Spain
+  creator:
+  - Juanjo Giménez
+  - Pere Altimira
+  recognition:
+  - Palme d'Or - Short Film, Cannes 2016
+  - Academy Award nomination - Live Action Short
+  genre:
+  - romance
+  - workplace
+  - dance
+  dialogue_level: low
+  primary_engine: E06_ordinary_task_hidden_relationship
+  secondary_engine: E13_repeated_routine_shift
+  premise_function: 把枯燥的停车场监控工作变成两名错班保安通过录像和舞蹈建立秘密交流的通道。
+  dramatic_question: 两个几乎无法同时相处的人，能否在制度化工作中发现并回应对方隐藏的生命力？
+  protagonist_goal: 起初完成例行监控与调查，后来确认并回应同事留下的秘密表达。
+  false_strategy_or_blind_spot: 把监控画面只当作审查工具，把同事只当作交接班的功能性人物。
+  rule_or_constraint: 两人工作班次错开，只能通过停车场录像、时间码和短暂交接沟通。
+  escalation_pattern:
+  - 例行交接
+  - 发现异常录像
+  - 追查录像中的舞蹈
+  - 用自己的舞蹈回应
+  - 双方通过系统持续交换
+  - 公共空间中关系被重新看见
+  turning_point: 监控从监督违规的工具，转化为两个人主动交流和展示真实自我的媒介。
+  climax_choice: 主角冒着工作暴露风险，用身体和摄像头留下回应，而不是继续做旁观者。
+  ending_function:
+  - relationship_payoff
+  - space_redefinition
+  - joyful_release
+  emotional_curve:
+  - 乏味
+  - 好奇
+  - 惊喜
+  - 羞涩
+  - 共谋感
+  - 释放
+  visual_hook: 空旷停车场的监控画面中，保安独自跳舞，并通过精确时间码给另一个班次留言。
+  medium_advantage:
+  - 真人舞蹈表现压抑岗位下的身体生命力
+  - 监控视角天然构成信息隐藏
+  - 真实停车场的冷硬空间与舞蹈形成反差
+  virality_triggers:
+  - 无须大量对白
+  - 意外才艺揭示
+  - 温柔关系
+  - 形式与主题统一
+  - 可重看寻找录像线索
+  production_profile:
+    character_load: two_primary_few_support
+    location_load: single_parking_structure
+    asset_complexity: low
+    performance_dependency: very_high_dance
+    dialogue_lipsync_risk: low
+    ai_feasibility: medium
+    main_generation_risks:
+    - 舞蹈动作连续性
+    - 监控机位空间对应
+    - 时间码与交接逻辑
+    - 肢体表演不能僵硬
+  reusable_principles:
+  - 工作工具可以从权力和监控装置转化为私人表达媒介。
+  - 关系建立不一定靠对话，可通过行动的提出、回应和升级完成。
+  - 同一空间在角色发现彼此后应产生新的意义。
+  - 形式装置最好同时承担叙事信息、人物交流和视觉风格。
+  anti_copy_boundary:
+  - 不要复制停车场保安通过监控录像跳舞交流。
+  - 不要把监控屏幕加一段才艺表演就称为同类原创。
+  - 需改变职业工具、交流限制和角色隐藏面。
+  best_for_prompts:
+  - 无对白关系
+  - 工作空间再定义
+  - 监控叙事
+  - 舞蹈与动作交流
+  weak_imitation_symptoms:
+  - 角色突然表演才艺但不改变关系
+  - 录像只是花哨形式
+  - 结尾只让两人见面而无选择成本
+  editorial_confidence: high
+  source_urls:
+  - https://www.festival-cannes.com/en/f/timecode/
+  - https://www.oscars.org/oscars/ceremonies/2017
+- id: LA-006
+  title_en: The Phone Call
+  title_zh: 电话
+  year: 2013
+  medium: live_action_drama
+  runtime_band: 15_to_25_min
+  country_or_region: United Kingdom
+  creator:
+  - Mat Kirkby
+  - James Lucas
+  recognition:
+  - Academy Award winner - Best Live Action Short Film
+  genre:
+  - drama
+  - crisis
+  - human_connection
+  dialogue_level: high_voice_driven
+  primary_engine: E05_countdown_sacrifice
+  secondary_engine: E04_information_reframe
+  premise_function: 把一场看不见对方的危机电话压缩为实时任务，让声音细节逐渐改变接线员对来电者处境的理解。
+  dramatic_question: 接线员能否在只靠声音和有限信息的情况下阻止来电者完成不可逆行为？
+  protagonist_goal: 让来电者继续说话、定位其处境并保持生命联系。
+  false_strategy_or_blind_spot: 依赖培训话术与问题清单，直到她必须真正听见对方而不只是处理流程。
+  rule_or_constraint: 双方空间分离；信息来源主要是声音；危机具有实时倒计时。
+  escalation_pattern:
+  - 普通热线工作
+  - 来电透露自杀意图
+  - 接线员按流程稳定对方
+  - 对方信息与声音细节逐渐完整
+  - 时间和身体状态恶化
+  - 通话结束后留下情绪余波
+  turning_point: 职业流程无法继续覆盖个人情感，接线员必须以真实的人回应。
+  climax_choice: 她放弃纯粹中立的话术，承担情感风险保持连接。
+  ending_function:
+  - emotional_aftershock
+  - information_reframe
+  - human_connection
+  emotional_curve:
+  - 日常
+  - 警觉
+  - 焦虑
+  - 亲密
+  - 无力
+  - 温柔余痛
+  visual_hook: 狭小热线中心里，一个人的表情与电话另一端不可见的生命同步变化。
+  medium_advantage:
+  - 真人近景能承载听见而非看见的表演
+  - 声音成为主要场景和行动
+  - 现实时间提高危机压力
+  virality_triggers:
+  - 强表演
+  - 信息逐层释放
+  - 社会议题
+  - 情绪后劲
+  - 单一场景高完成度
+  production_profile:
+    character_load: one_on_screen_plus_voice
+    location_load: single_call_center
+    asset_complexity: low
+    performance_dependency: very_high
+    dialogue_lipsync_risk: high
+    ai_feasibility: low_to_medium
+    main_generation_risks:
+    - 长对白自然度
+    - 微表情连续性
+    - 声音表演
+    - 避免用剪辑掩盖情绪逻辑
+  reusable_principles:
+  - 看不见的角色仍可以通过声音、停顿和环境噪声形成具体存在。
+  - 实时危机中的信息释放必须改变接线者策略，而非只增加悲惨背景。
+  - 职业程序与真实共情之间的摩擦可以构成人物弧光。
+  - 单场景戏剧需要让每一轮对话都改变风险、关系或认知。
+  anti_copy_boundary:
+  - 不要复制自杀热线接线员与孤独老人通话的情境。
+  - 不要用最后一句背景揭示代替前文戏剧推进。
+  - 语音驱动短片必须另建职业任务、信息限制和行动后果。
+  best_for_prompts:
+  - 单场景对白戏
+  - 声音叙事
+  - 实时危机
+  - 职业程序与人性
+  weak_imitation_symptoms:
+  - 全片只是倾诉悲惨经历
+  - 接线员没有策略变化
+  - 用音乐和哭戏代替信息推进
+  editorial_confidence: high
+  source_urls:
+  - https://www.oscars.org/oscars/ceremonies/2015/A--E
+- id: LA-007
+  title_en: Stutterer
+  title_zh: 口吃
+  year: 2015
+  medium: live_action_drama
+  runtime_band: 10_to_15_min
+  country_or_region: Ireland / United Kingdom
+  creator:
+  - Benjamin Cleary
+  - Serena Armitage
+  recognition:
+  - Academy Award winner - Best Live Action Short Film
+  genre:
+  - romance
+  - character_study
+  - communication
+  dialogue_level: medium_with_inner_voice
+  primary_engine: E11_identity_performance_loss_of_control
+  secondary_engine: E04_information_reframe
+  premise_function: 对比主角流畅、锋利的内心语言与现实口语障碍，让一次线下见面迫使他停止依赖文字身份。
+  dramatic_question: 一个在文字中能自在表达、在现实中难以开口的人，是否敢让线上关系看见真实的自己？
+  protagonist_goal: 维持与线上对象的关系，同时避免面对面暴露自己的口吃。
+  false_strategy_or_blind_spot: 相信只要把关系留在文字里，就能保留理想自我并避免被拒绝。
+  rule_or_constraint: 内心声音与外在说话能力严重不对称；线下见面会取消文字媒介的保护。
+  escalation_pattern:
+  - 展示内心与口语反差
+  - 线上交流亲密增加
+  - 对方提出见面
+  - 主角准备并逃避
+  - 现实相遇
+  - 新信息重新定义沟通障碍
+  turning_point: 线上关系提出进入现实空间，主角再无法只用精心编辑的文字维持身份。
+  climax_choice: 他选择赴约并让真实身体进入关系，而不是继续隐藏。
+  ending_function:
+  - identity_acceptance
+  - information_reframe
+  - romantic_release
+  emotional_curve:
+  - 幽默自嘲
+  - 孤独
+  - 期待
+  - 恐惧
+  - 暴露
+  - 轻盈释然
+  visual_hook: 主角内心拥有完整流畅的独白，面对最简单口头交流却被一个音节困住。
+  medium_advantage:
+  - 真人面部、呼吸和口语节奏不可替代
+  - 内心旁白与现实声轨形成主观电影语言
+  - 线下相遇依赖细微观察
+  virality_triggers:
+  - 强代入
+  - 形式化内外反差
+  - 温柔反转
+  - 少场景人物故事
+  - 可讨论的沟通主题
+  production_profile:
+    character_load: one_primary_plus_small_support
+    location_load: few_urban_locations
+    asset_complexity: low
+    performance_dependency: very_high
+    dialogue_lipsync_risk: very_high
+    ai_feasibility: low
+    main_generation_risks:
+    - 口吃表演不能漫画化
+    - 内外声画节奏
+    - 面部一致性
+    - 结尾信息揭示分寸
+  reusable_principles:
+  - 角色最有魅力的能力可以存在于观众可感知、其他角色却暂时无法获得的层面。
+  - 身份表演的代价应在关系要求进入现实后显现。
+  - 最终揭示最好扩大两人连接，而不是把残障当作惊奇机关。
+  - 主观声音应暴露人物的活力、偏见和幽默，而不仅解释情绪。
+  anti_copy_boundary:
+  - 不要复制流畅内心独白加现实口吃、线上约会和结尾对方同为听障的组合。
+  - 残障不可仅作为反转道具。
+  - 若写沟通障碍，应建立独特媒介保护与高潮暴露方式。
+  best_for_prompts:
+  - 内外声音反差
+  - 线上身份与现实
+  - 细腻爱情
+  - 主观叙事
+  weak_imitation_symptoms:
+  - 把障碍本身写成全部人格
+  - 最后靠另一个残障身份制造惊喜
+  - 内心旁白只复述画面
+  editorial_confidence: high
+  source_urls:
+  - https://www.oscars.org/oscars/ceremonies/2016/U--Z
+- id: LA-008
+  title_en: The Neighbors' Window
+  title_zh: 邻居的窗
+  year: 2019
+  medium: live_action_drama
+  runtime_band: 15_to_25_min
+  country_or_region: United States
+  creator:
+  - Marshall Curry
+  recognition:
+  - Academy Award winner - Best Live Action Short Film
+  - Official YouTube upload exceeded 20M views
+  genre:
+  - family_drama
+  - voyeurism
+  - life_comparison
+  dialogue_level: medium
+  primary_engine: E10_observation_misjudgment
+  secondary_engine: E04_information_reframe
+  premise_function: 让疲惫母亲通过窗户把邻居的碎片生活想象成自由人生，再让对方同样的凝视揭示互相羡慕。
+  dramatic_question: 主角对邻居生活的想象，会让她逃离自己的家庭，还是迫使她重新看见自身生活？
+  protagonist_goal: 借观看邻居获得对失去自由与青春的补偿。
+  false_strategy_or_blind_spot: 把窗口中的高光片段当成他人完整人生，把自己的后台劳动当成全部人生。
+  rule_or_constraint: 主角只能从远处看见无声、断裂的生活片段，无法知道时间跨度和代价。
+  escalation_pattern:
+  - 发现年轻邻居
+  - 观看成为习惯
+  - 羡慕加深并影响婚姻情绪
+  - 邻居生活突然改变
+  - 主角跨越距离接触
+  - 对方透露相反视角
+  turning_point: 被观看的自由生活出现疾病与衰败，幻想不再能维持。
+  climax_choice: 主角停止做隐形旁观者，走向对方并真正进入她的处境。
+  ending_function:
+  - perspective_reframe
+  - empathy_release
+  - life_revaluation
+  emotional_curve:
+  - 疲惫
+  - 窥视快感
+  - 嫉妒
+  - 不安
+  - 悲伤
+  - 感激与余痛
+  visual_hook: 两扇相对的城市公寓窗户，把人生剪成彼此误读的无声电影。
+  medium_advantage:
+  - 真人年龄、身体和家庭劳动提供真实时间感
+  - 窗框自然形成画中画
+  - 长期变化可通过固定视点和蒙太奇表达
+  virality_triggers:
+  - 普遍的社会比较
+  - 窥视悬念
+  - 观点反转
+  - 家庭共鸣
+  - 结尾带讨论空间
+  production_profile:
+    character_load: two_households
+    location_load: two_facing_apartments
+    asset_complexity: medium
+    performance_dependency: high
+    dialogue_lipsync_risk: medium
+    ai_feasibility: medium
+    main_generation_risks:
+    - 跨窗空间匹配
+    - 时间跨度和年龄变化
+    - 家庭成员一致性
+    - 偷窥视点不能混乱
+  reusable_principles:
+  - 观察型故事要严格限制主角能获得的信息，让误判来自真实碎片而非编剧欺骗。
+  - 重构时应让被羡慕者也拥有对主角生活的视角。
+  - 固定空间装置可以承载时间、欲望与权力变化。
+  - 最终转变不必否定主角困境，而是让她同时看见失去与拥有。
+  anti_copy_boundary:
+  - 不要复制对面年轻情侣、母亲窥视、疾病和互相羡慕的完整组合。
+  - 不要把任何窗户故事都以‘他们也羡慕我’结尾。
+  - 需改变观察媒介、误读对象和最终行动。
+  best_for_prompts:
+  - 生活比较
+  - 固定视点
+  - 观点重构
+  - 家庭现实
+  weak_imitation_symptoms:
+  - 只展示别人生活并在结尾卖惨
+  - 主角没有跨越旁观位置
+  - 反转否认主角真实疲惫
+  editorial_confidence: high
+  source_urls:
+  - https://marshallcurry.com/tnw.html
+  - https://www.youtube.com/watch?v=k1vCrsZ80M4
+  - https://www.oscars.org/oscars/ceremonies/2020/P--T
+- id: LA-009
+  title_en: Curfew
+  title_zh: 宵禁
+  year: 2012
+  medium: live_action_drama
+  runtime_band: 15_to_25_min
+  country_or_region: United States
+  creator:
+  - Shawn Christensen
+  recognition:
+  - Academy Award winner - Best Live Action Short Film
+  genre:
+  - dark_drama
+  - family
+  - redemption
+  dialogue_level: medium
+  primary_engine: E06_ordinary_task_hidden_relationship
+  secondary_engine: E13_repeated_routine_shift
+  premise_function: 在主角自毁的最低点，给他一个必须照看外甥女几小时的具体任务，让关系劳动暂时打断死亡冲动。
+  dramatic_question: 一个准备结束生命的人，能否在短暂照看孩子的任务中重新承担对另一个人的责任？
+  protagonist_goal: 起初只是完成姐姐交代的临时照看；随后保护并陪伴孩子。
+  false_strategy_or_blind_spot: 认为自己对任何人都没有价值，也不再需要参与关系。
+  rule_or_constraint: 照看任务有明确时间窗口；成人与孩子关系疏离；主角自身处于高风险状态。
+  escalation_pattern:
+  - 自毁行为被电话打断
+  - 被迫接孩子
+  - 尴尬互动
+  - 共同活动建立短暂信任
+  - 家庭旧伤重新出现
+  - 任务结束后主角面对是否继续活下去
+  turning_point: 孩子不再只是负担，而开始把真实需要交给他。
+  climax_choice: 主角选择回应孩子和家人的未来联系，而不是回到原先的自毁路径。
+  ending_function:
+  - interrupted_self_destruction
+  - relationship_seed
+  - ambiguous_hope
+  emotional_curve:
+  - 绝望
+  - 荒诞打断
+  - 抵触
+  - 连接
+  - 冲突
+  - 微弱希望
+  visual_hook: 一个正在浴缸中自杀的人，被电话要求去接几乎不认识的孩子。
+  medium_advantage:
+  - 真人表演能容纳黑暗、自嘲和孩子直率之间的冲突
+  - 城市夜间空间形成临时逃离
+  - 关系变化依赖微小反应而非概念特效
+  virality_triggers:
+  - 开场强钩子
+  - 黑暗与温暖反差
+  - 儿童关系
+  - 人物救赎但不过度保证
+  - 可扩展成长片
+  production_profile:
+    character_load: two_primary_plus_support
+    location_load: multiple_urban
+    asset_complexity: medium
+    performance_dependency: very_high
+    dialogue_lipsync_risk: high
+    ai_feasibility: low
+    main_generation_risks:
+    - 儿童表演
+    - 自杀内容处理
+    - 多场景一致性
+    - 夜景与舞蹈段落调度
+  reusable_principles:
+  - 救赎故事需要一个必须完成的外部任务，不能只靠人物被劝开。
+  - 孩子角色应拥有自己的目标与判断，而不是治疗成人的工具。
+  - 开场危机可以被日常义务打断，由责任产生新的时间线。
+  - 希望型结尾应表现下一次具体行动，而非宣布人物痊愈。
+  anti_copy_boundary:
+  - 不要复制浴缸自杀被姐姐电话打断、照看外甥女一夜的结构。
+  - 不要把儿童写成天然治愈装置。
+  - 新故事需改变任务关系、责任成本和结尾承诺。
+  best_for_prompts:
+  - 人物救赎
+  - 一夜关系
+  - 黑色开场
+  - 临时照护任务
+  weak_imitation_symptoms:
+  - 孩子说一句哲理成人就想通
+  - 主角困境只有悲惨背景
+  - 结尾突然完全康复
+  editorial_confidence: high
+  source_urls:
+  - https://curfewfilm.com/
+  - https://www.oscars.org/events/oscar-celebrates-shorts
+- id: LA-010
+  title_en: Validation
+  title_zh: 免费停车
+  year: 2006
+  medium: live_action_comedy
+  runtime_band: 10_to_20_min
+  country_or_region: United States
+  creator:
+  - Kurt Kuenne
+  recognition:
+  - Multiple festival awards
+  - Official YouTube upload exceeded 10M views
+  genre:
+  - romantic_comedy
+  - fable
+  - musical_comedy
+  dialogue_level: high_stylized
+  primary_engine: E06_ordinary_task_hidden_relationship
+  secondary_engine: E13_repeated_routine_shift
+  premise_function: 把停车票验证员对‘validation’的字面工作，转化成他持续发现并说出陌生人价值的社会功能。
+  dramatic_question: 一个能让所有人微笑的人，能否在遇到无法被他的方法打动的人后保持自己的给予方式？
+  protagonist_goal: 让来到窗口的人感到被看见，后来希望让一名不微笑的女人重新微笑。
+  false_strategy_or_blind_spot: 相信同一种赞美与乐观可以解决每个人的痛苦。
+  rule_or_constraint: 日常岗位提供短暂接触；他的能力不是魔法，而是高度风格化的关注和语言。
+  escalation_pattern:
+  - 重复验证票据同时肯定顾客
+  - 影响扩散
+  - 遇到无法回应的人
+  - 个人使命转为执着
+  - 失去原有位置或方法
+  - 通过新的具体行动理解对方
+  turning_point: 第一次有人不接受或无法回应他的常规肯定，使他的身份与方法遭遇失败。
+  climax_choice: 他必须从展示自己能让人开心，转为真正理解对方需要什么。
+  ending_function:
+  - romantic_payoff
+  - wordplay_completion
+  - optimistic_release
+  emotional_curve:
+  - 轻快
+  - 喜悦扩散
+  - 挫败
+  - 执着
+  - 自我调整
+  - 浪漫满足
+  visual_hook: 停车验证窗口里，职员不只给票盖章，还用极其具体的话‘验证’每一个人。
+  medium_advantage:
+  - 真人喜剧节奏与群演反应形成感染力
+  - 黑白风格强化寓言和老式浪漫
+  - 语言双关成为行动机制
+  virality_triggers:
+  - 正向高唤醒情绪
+  - 可分享的善意
+  - 清晰文字游戏
+  - 重复结构
+  - 浪漫结局
+  production_profile:
+    character_load: one_primary_one_secondary_many_cameos
+    location_load: several_but_simple
+    asset_complexity: medium_due_to_cast
+    performance_dependency: very_high_comedy
+    dialogue_lipsync_risk: very_high
+    ai_feasibility: low
+    main_generation_risks:
+    - 大量不同角色一致性
+    - 台词节奏
+    - 情绪不能显得广告化
+    - 避免过甜
+  reusable_principles:
+  - 职业名称或工作动作可以同时成为主题隐喻和重复喜剧机制。
+  - 正能量故事也需要方法失败、执着代价和人物调整。
+  - 每次重复应加入新的对象反应，扩大世界而非机械复读。
+  - 温暖不是抽象台词，而是人物准确看见对方的具体细节。
+  anti_copy_boundary:
+  - 不要复制停车票验证员用赞美让所有人微笑。
+  - 不要直接用同音双关职业展开同样的爱情。
+  - 若使用积极寓言，必须设计新的社会动作和真正的失败点。
+  best_for_prompts:
+  - 正向传播
+  - 职业双关
+  - 浪漫喜剧
+  - 重复蒙太奇
+  weak_imitation_symptoms:
+  - 主角无限善良且从不犯错
+  - 所有陌生人立刻被一句话治愈
+  - 整体像品牌公益广告
+  editorial_confidence: high
+  source_urls:
+  - https://kurtkuenne.com/movies/validation/
+  - https://www.youtube.com/watch?v=Cbk980jV7Ao
+- id: AN-001
+  title_en: Bao
+  title_zh: 包宝宝
+  year: 2018
+  medium: 3d_animation
+  runtime_band: 5_to_10_min
+  country_or_region: United States / Canada cultural setting
+  creator:
+  - Domee Shi
+  - Becky Neiman-Cobb
+  recognition:
+  - Academy Award winner - Best Animated Short Film
+  genre:
+  - family
+  - fantasy
+  - metaphor
+  dialogue_level: none_or_minimal
+  primary_engine: E03_visualized_inner_life
+  secondary_engine: E09_goal_montage
+  premise_function: 把母亲对孩子成长与离家的情感，具象成她亲手制作、养大且可以吞下的包子孩子。
+  dramatic_question: 母亲能否允许她重新得到的‘孩子’成长并离开，而不是通过控制保留他？
+  protagonist_goal: 重新体验被需要的母职，并把孩子留在自己身边。
+  false_strategy_or_blind_spot: 把照顾等同于控制，把孩子保持幼小视为维持亲密的唯一方式。
+  rule_or_constraint: 食物孩子按真实孩子一样快速成长；他的独立愿望与母亲控制欲冲突。
+  escalation_pattern:
+  - 包子诞生
+  - 养育日常
+  - 成长蒙太奇
+  - 孩子建立外部生活
+  - 母亲阻止离开
+  - 极端吞噬动作
+  - 现实关系揭示与修复
+  turning_point: 母亲发现养育对象不再只接受她安排，而要进入外部世界。
+  climax_choice: 她在恐惧中选择彻底占有，随后必须面对这项冲动在真实母子关系中的含义。
+  ending_function:
+  - metaphor_reveal
+  - emotional_reconciliation
+  - cultural_specificity_payoff
+  emotional_curve:
+  - 寂寞
+  - 惊喜
+  - 亲密
+  - 焦虑
+  - 控制冲突
+  - 震惊
+  - 和解
+  visual_hook: 一个中国妈妈包出的包子突然活过来，并像儿子一样成长。
+  medium_advantage:
+  - 动画让食物生命化自然成立
+  - 可用身体比例和食物质感跨越时间
+  - 吞噬隐喻能在不写实的前提下同时可怕又可理解
+  virality_triggers:
+  - 文化具体但情感普遍
+  - 一句话奇观
+  - 无对白
+  - 强烈情绪转折
+  - 可讨论的母子关系
+  production_profile:
+    character_load: small_family
+    location_load: few_domestic_and_city
+    asset_complexity: high_food_and_character_animation
+    performance_dependency: high_animation_acting
+    dialogue_lipsync_risk: none
+    ai_feasibility: medium
+    main_generation_risks:
+    - 包子角色跨年龄设计
+    - 食物与身体互动
+    - 母亲面部表演
+    - 隐喻揭示不能混乱
+  reusable_principles:
+  - 选择一个与文化、家庭劳动和人物身体经验有关的隐喻对象。
+  - 隐喻物必须完整经历关系变化，而不只是开场奇观。
+  - 最极端的幻想动作应准确外化人物最不愿承认的冲动。
+  - 结尾回到现实不是解释谜底，而是让幻想中的情绪在真实关系中获得行动回应。
+  anti_copy_boundary:
+  - 不要复制食物孩子、空巢母亲和吞下孩子的组合。
+  - 不要简单把包子换成饺子、蛋糕、玩具或宠物。
+  - 新隐喻必须来自人物自己的劳动、文化或关系控制方式。
+  best_for_prompts:
+  - 动画隐喻
+  - 亲情
+  - 无对白
+  - 文化细节
+  weak_imitation_symptoms:
+  - 物品活过来但和主题无内在联系
+  - 母爱只表现为温柔或牺牲
+  - 结尾用真人段落解释所有象征
+  editorial_confidence: high
+  source_urls:
+  - https://www.pixar.com/bao/
+  - https://www.oscars.org/oscars/ceremonies/2019/U--Z
+- id: AN-002
+  title_en: Piper
+  title_zh: 鹬
+  year: 2016
+  medium: 3d_animation
+  runtime_band: 5_to_10_min
+  country_or_region: United States
+  creator:
+  - Alan Barillaro
+  recognition:
+  - Academy Award winner - Best Animated Short Film
+  genre:
+  - coming_of_age
+  - nature
+  - adventure
+  dialogue_level: none
+  primary_engine: E13_repeated_routine_shift
+  secondary_engine: E03_visualized_inner_life
+  premise_function: 用小鸟觅食这一极简单目标，通过同一波浪威胁的重复与视角改变完成成长。
+  dramatic_question: 害怕海浪的幼鸟能否找到一种不是硬扛恐惧、而是重新理解海浪的方法？
+  protagonist_goal: 离开巢穴，在潮线找到食物。
+  false_strategy_or_blind_spot: 最初依赖母亲喂食；受挫后把所有海浪都理解为纯粹危险。
+  rule_or_constraint: 食物只在退潮后的湿沙中短暂出现，海浪周期性覆盖区域。
+  escalation_pattern:
+  - 被饥饿推动离巢
+  - 模仿成年鸟
+  - 遭浪打击形成恐惧
+  - 回避导致更饿
+  - 观察小螃蟹钻沙
+  - 在浪下看到新世界
+  - 主动利用浪获取优势
+  turning_point: 主角从躲避浪，转为观察另一个更小生物如何与浪相处。
+  climax_choice: 她选择进入沙中面对浪，改变观看位置而非等待危险消失。
+  ending_function:
+  - mastery
+  - perspective_shift
+  - joyful_release
+  emotional_curve:
+  - 好奇
+  - 受挫
+  - 恐惧
+  - 观察
+  - 惊奇
+  - 自信
+  - 喜悦
+  visual_hook: 微小幼鸟在巨大海浪面前，随后从水下看见闪光贝壳世界。
+  medium_advantage:
+  - 动画可把小动物主观尺度极度放大
+  - 无对白动物表演跨文化
+  - 水、沙和羽毛质感本身形成观看价值
+  virality_triggers:
+  - 可爱角色
+  - 明确目标
+  - 失败—学习—成功
+  - 视觉奇观
+  - 家庭观众普适
+  production_profile:
+    character_load: one_primary_small_animal_group
+    location_load: single_beach
+    asset_complexity: very_high_water_sand_fur
+    performance_dependency: high_physical
+    dialogue_lipsync_risk: none
+    ai_feasibility: low_to_medium
+    main_generation_risks:
+    - 水体连续性
+    - 羽毛湿润状态
+    - 角色尺度
+    - 动物动作解剖
+    - 浪的周期逻辑
+  reusable_principles:
+  - 成长的解决方案最好来自新的观察方式，而非主角突然勇敢。
+  - 重复同一挑战时，每轮应改变知识、策略或观看尺度。
+  - 弱小角色与巨大自然力的尺度反差天然制造情绪。
+  - 无对白目标必须通过饥饿、视线、模仿和身体后果清楚表达。
+  anti_copy_boundary:
+  - 不要复制幼鸟怕浪、观察螃蟹钻沙后克服恐惧。
+  - 不要把动物和自然障碍简单替换。
+  - 新成长故事需要新的错误策略、导师机制和视角发现。
+  best_for_prompts:
+  - 动物成长
+  - 单场景
+  - 自然挑战
+  - 无对白
+  weak_imitation_symptoms:
+  - 主角第三次直接成功
+  - 导师只说教
+  - 视觉奇观与解决问题无关
+  editorial_confidence: high
+  source_urls:
+  - https://www.pixar.com/piper/
+- id: AN-003
+  title_en: Kitbull
+  title_zh: 猫与斗牛犬
+  year: 2019
+  medium: 2d_animation
+  runtime_band: 5_to_10_min
+  country_or_region: United States
+  creator:
+  - Rosana Sullivan
+  - Kathryn Hendrickson
+  recognition:
+  - Academy Award nomination - Best Animated Short Film
+  genre:
+  - friendship
+  - animal
+  - rescue
+  dialogue_level: none
+  primary_engine: E07_two_lonely_characters_rescue
+  secondary_engine: E12_spatial_relationship_change
+  premise_function: 让一只高度独立的流浪猫和一只受虐斗牛犬通过连续的空间接近、退缩和互助建立信任。
+  dramatic_question: 两个都用防御保护自己的动物，能否在危险中承担相信对方的风险？
+  protagonist_goal: 猫要保持安全和自主；狗要获得接触与逃离伤害。
+  false_strategy_or_blind_spot: 猫把任何靠近都视为威胁；狗在长期伤害下不敢主动离开。
+  rule_or_constraint: 两者被围栏、箱子和人类暴力空间隔开，沟通只能靠身体动作。
+  escalation_pattern:
+  - 空间相邻但互不信任
+  - 狗尝试友好被拒绝
+  - 伤害痕迹出现
+  - 猫靠近并提供小帮助
+  - 共同逃离
+  - 进入新的安全家庭
+  turning_point: 猫看到狗真实受伤，重新解释先前所有笨拙接近。
+  climax_choice: 猫从旁观和自保转为冒险帮助狗脱离囚禁。
+  ending_function:
+  - earned_trust
+  - joint_escape
+  - warm_release
+  emotional_curve:
+  - 警惕
+  - 轻喜剧
+  - 不安
+  - 同情
+  - 紧张
+  - 自由
+  - 温暖
+  visual_hook: 小猫在纸箱堡垒中独自玩耍，巨大斗牛犬被铁链困在相邻院落。
+  medium_advantage:
+  - 手绘造型允许夸张体型反差
+  - 动物动作和空间距离代替对白
+  - 粗粝线条与温暖色彩可随关系变化
+  virality_triggers:
+  - 猫狗角色
+  - 受伤者互助
+  - 无对白
+  - 逃离与领养满足
+  - 强表情动画
+  production_profile:
+    character_load: two_primary_animals_few_humans
+    location_load: two_main_spaces
+    asset_complexity: medium
+    performance_dependency: very_high_animation_acting
+    dialogue_lipsync_risk: none
+    ai_feasibility: medium
+    main_generation_risks:
+    - 动物身份一致性
+    - 体型互动
+    - 暴力表现分寸
+    - 信任变化需靠小动作
+  reusable_principles:
+  - 双角色关系要给双方不同的防御方式和不同的需要。
+  - 信任不是一次友善就建立，而应经历误读、脆弱暴露和有成本的帮助。
+  - 空间边界可直观表示关系边界。
+  - 最后共同逃离应是此前互助动作的升级，而非外部救援突然出现。
+  anti_copy_boundary:
+  - 不要复制流浪小猫、受虐斗牛犬、斗狗场和共同逃离。
+  - 不要把动物替换成其他萌宠而保留完全相同的关系链。
+  - 新故事应重建双方防御、空间边界和互助成本。
+  best_for_prompts:
+  - 动物友情
+  - 无对白关系
+  - 空间边界
+  - 互救
+  weak_imitation_symptoms:
+  - 受伤角色只负责让观众哭
+  - 两个角色很快成为朋友
+  - 最终获救完全依赖人类
+  editorial_confidence: high
+  source_urls:
+  - https://www.pixar.com/kitbull
+  - https://www.oscars.org/oscars/ceremonies/2020/P--T
+- id: AN-004
+  title_en: Hair Love
+  title_zh: 发之恋
+  year: 2019
+  medium: 2d_animation
+  runtime_band: 5_to_10_min
+  country_or_region: United States
+  creator:
+  - Matthew A. Cherry
+  - Karen Rupert Toliver
+  recognition:
+  - Academy Award winner - Best Animated Short Film
+  genre:
+  - family
+  - daily_task
+  - representation
+  dialogue_level: low
+  primary_engine: E06_ordinary_task_hidden_relationship
+  secondary_engine: E13_repeated_routine_shift
+  premise_function: 把父亲第一次替女儿打理复杂发型的日常任务，变成家庭缺席、学习和爱的具体证明。
+  dramatic_question: 缺乏经验的父亲能否在重要日子完成女儿的发型，并理解这项劳动对家庭的意义？
+  protagonist_goal: 为女儿完成她想要的发型，准时出门。
+  false_strategy_or_blind_spot: 起初把头发视为难以控制的问题，试图用最快方法回避，而不是学习。
+  rule_or_constraint: 发型有明确视觉目标；父亲技术不足；女儿对结果有情感需要。
+  escalation_pattern:
+  - 女儿提出发型目标
+  - 父亲多次失败
+  - 双方挫败
+  - 借助母亲留下的教程
+  - 父女合作
+  - 完成发型并揭示探望母亲的背景
+  turning_point: 父亲停止对抗头发，开始接受女儿和教程的指导。
+  climax_choice: 他愿意承认不会、耐心学习，并让女儿参与解决。
+  ending_function:
+  - task_payoff
+  - hidden_context_reveal
+  - family_reunion
+  emotional_curve:
+  - 期待
+  - 喜剧挫败
+  - 冲突
+  - 合作
+  - 自豪
+  - 温情与思念
+  visual_hook: 父亲像面对强大对手一样面对女儿蓬松复杂的头发。
+  medium_advantage:
+  - 动画可清晰夸张头发体积与失败动作
+  - 家庭角色表演适合无大段对白
+  - 造型完成本身提供视觉满足
+  virality_triggers:
+  - 日常可共鸣任务
+  - 父女关系
+  - 代表性文化细节
+  - 教程式升级
+  - 结尾背景提升情绪
+  production_profile:
+    character_load: small_family
+    location_load: home_plus_one_destination
+    asset_complexity: high_hair_animation
+    performance_dependency: high
+    dialogue_lipsync_risk: low
+    ai_feasibility: medium
+    main_generation_risks:
+    - 发型阶段连续性
+    - 手与头发交互
+    - 教程画面嵌套
+    - 文化细节准确
+  reusable_principles:
+  - 选一个关系中真实存在、必须亲手完成的照护任务。
+  - 任务失败要暴露人物习惯，而不仅制造闹剧。
+  - 教程、遗留物或共同记忆可以让缺席角色参与当前行动。
+  - 隐藏背景应增加任务意义，但任务本身在揭示前也必须成立。
+  anti_copy_boundary:
+  - 不要复制父亲给黑人女儿梳头并去医院探望母亲的结构。
+  - 不要把某种文化身体特征仅当作励志道具。
+  - 新普通任务必须来自另一段关系真正需要的劳动。
+  best_for_prompts:
+  - 家庭日常
+  - 照护劳动
+  - 任务型温情
+  - 少对白动画
+  weak_imitation_symptoms:
+  - 笨爸爸连续搞笑后突然成功
+  - 结尾疾病只为催泪
+  - 文化细节被泛化
+  editorial_confidence: high
+  source_urls:
+  - https://www.oscars.org/oscars/ceremonies/2020/A--E
+- id: AN-005
+  title_en: The Present
+  title_zh: 礼物
+  year: 2014
+  medium: 3d_animation
+  runtime_band: under_5_min
+  country_or_region: Germany
+  creator:
+  - Jacob Frey
+  - Markus Kranzler
+  recognition:
+  - Screened at 180+ festivals; 50+ awards according to official upload
+  genre:
+  - family
+  - disability
+  - coming_of_age
+  dialogue_level: low
+  primary_engine: E04_information_reframe
+  secondary_engine: E07_two_lonely_characters_rescue
+  premise_function: 让观众与男孩一起先把三条腿小狗视为缺陷，再通过小狗不受限制的行动和男孩身体真相重构这种判断。
+  dramatic_question: 封闭在游戏中的男孩是否愿意接受这只不符合预期的礼物，并走出房间？
+  protagonist_goal: 继续留在可控制的游戏世界，拒绝母亲带来的干扰。
+  false_strategy_or_blind_spot: 把可见残缺等同于无用，也通过拒绝小狗回避自己对身体处境的感受。
+  rule_or_constraint: 观众起初只看到男孩上半身；小狗无法改变身体，却能自由游戏。
+  escalation_pattern:
+  - 礼物打断游戏
+  - 小狗出现并被嫌弃
+  - 小狗不断邀请玩耍
+  - 身体限制造成小挫折但不停止
+  - 男孩态度软化
+  - 起身揭示自身状况并出门
+  turning_point: 小狗在一次次跌倒后仍继续玩，使男孩对‘缺陷’的判断无法维持。
+  climax_choice: 男孩选择离开游戏和房间，拿起拐杖与小狗出去。
+  ending_function:
+  - information_reframe
+  - character_choice
+  - uplifting_release
+  emotional_curve:
+  - 疏离
+  - 嫌弃
+  - 轻喜剧
+  - 好感
+  - 理解
+  - 释然
+  visual_hook: 充满活力的三条腿小狗追逐红球，男孩始终坐在阴影中玩游戏。
+  medium_advantage:
+  - 动画控制构图隐藏信息而不显得作弊
+  - 小狗动作提供高情绪可读性
+  - 残障呈现可通过行为和选择而非说教完成
+  virality_triggers:
+  - 可爱动物
+  - 短时强反转
+  - 无须复杂对白
+  - 重新观看价值
+  - 积极情绪
+  production_profile:
+    character_load: one_boy_one_dog
+    location_load: single_room_plus_exit
+    asset_complexity: medium
+    performance_dependency: high
+    dialogue_lipsync_risk: low
+    ai_feasibility: high
+    main_generation_risks:
+    - 构图需公平隐藏信息
+    - 小狗三腿动作一致
+    - 男孩下肢揭示
+    - 避免残障猎奇
+  reusable_principles:
+  - 信息隐藏必须依靠自然构图和人物行为，不能故意剪掉观众理应看到的事实。
+  - 揭示前的故事也要有明确关系变化。
+  - 角色的选择比身份真相本身更重要。
+  - 重构型结尾应让前文细节获得新意义，而非推翻前文。
+  anti_copy_boundary:
+  - 不要复制残障男孩嫌弃残障小狗、最后起身揭示自己截肢。
+  - 不要把任意秘密身份放在最后一秒当情感按钮。
+  - 新故事需改变误判内容、关系推动方式和最终选择。
+  best_for_prompts:
+  - 认知重构
+  - 可爱动物
+  - 极短动画
+  - 公平信息隐藏
+  weak_imitation_symptoms:
+  - 全片只是为最后揭示服务
+  - 残障作为震惊素材
+  - 主角没有主动变化
+  editorial_confidence: high
+  source_urls:
+  - https://vimeo.com/152985022
+- id: AN-006
+  title_en: Negative Space
+  title_zh: 负空间
+  year: 2017
+  medium: stop_motion_animation
+  runtime_band: 5_to_10_min
+  country_or_region: France / United States / Japan
+  creator:
+  - Ru Kuwahata
+  - Max Porter
+  - Ron Koertge (source poem)
+  recognition:
+  - Academy Award nomination - Best Animated Short Film
+  - 300+ festivals and 126 prizes reported by producer
+  genre:
+  - family
+  - memory
+  - poetic
+  dialogue_level: voiceover_low
+  primary_engine: E06_ordinary_task_hidden_relationship
+  secondary_engine: E09_goal_montage
+  premise_function: 把父亲教儿子收拾行李的技术，变成两人长期相处的语言，并在葬礼时以一句关于棺木空间的观察回收关系。
+  dramatic_question: 一套看似实用的打包方法，如何成为一个孩子理解并记住经常缺席父亲的方式？
+  protagonist_goal: 学会把所有物品准确放进行李箱，并通过这项技能接近父亲。
+  false_strategy_or_blind_spot: 并非传统错误策略；情感张力来自父子把亲密压缩在技术和短暂出发前。
+  rule_or_constraint: 父亲经常出差；相处时间被打包动作限定；成年叙述从记忆回望。
+  escalation_pattern:
+  - 父亲示范
+  - 孩子练习
+  - 打包成为共同游戏
+  - 技能随年龄成熟
+  - 父亲离世
+  - 葬礼空间触发同一套观看方式
+  turning_point: 日常技能从当下陪伴，转为父亲缺席后唯一持续存在的语言。
+  climax_choice: 作品不是传统选择高潮，而以成年儿子无法停止使用父亲教给他的空间判断完成情感回收。
+  ending_function:
+  - object_memory_closure
+  - poetic_irony
+  - grief_aftershock
+  emotional_curve:
+  - 专注
+  - 亲密
+  - 时间流逝
+  - 缺席
+  - 丧失
+  - 克制余痛
+  visual_hook: 行李箱内部物品严丝合缝的定格动画，与父子身体距离形成对照。
+  medium_advantage:
+  - 定格材质让物件和空间具有触感
+  - 压缩与摆放动作适合逐帧控制
+  - 诗歌旁白与微缩场景形成记忆质感
+  virality_triggers:
+  - 极具体父子记忆
+  - 结尾一句回收全文
+  - 精致定格
+  - 普遍丧亲体验
+  - 可反复观看物件细节
+  production_profile:
+    character_load: two_across_ages
+    location_load: few_memory_spaces
+    asset_complexity: high_stop_motion
+    performance_dependency: medium
+    dialogue_lipsync_risk: low
+    ai_feasibility: medium
+    main_generation_risks:
+    - 物品布局连续性
+    - 年龄跨度
+    - 定格风格稳定
+    - 结尾克制不能过度煽情
+  reusable_principles:
+  - 寻找一项只有这段关系才有的具体技能，把它当作亲密语言。
+  - 物件排列或重复动作可承担时间蒙太奇。
+  - 结尾回收应来自人物已形成的观看习惯。
+  - 克制的幽默或职业化观察可以比直接哭泣更有丧失感。
+  anti_copy_boundary:
+  - 不要复制飞行员父亲教儿子打包、葬礼评价棺木空间。
+  - 不要简单把行李箱换成工具箱或收纳盒。
+  - 新故事要找到另一项真实共享技能及其最终不可逆语境。
+  best_for_prompts:
+  - 物件记忆
+  - 父子关系
+  - 诗意旁白
+  - 定格动画
+  weak_imitation_symptoms:
+  - 普通物品加一段葬礼就催泪
+  - 共享技能没有改变人物关系
+  - 结尾金句过度设计
+  editorial_confidence: high
+  source_urls:
+  - https://www.tinyinventions.com/main/negative-space/
+  - https://ikkifilms.com/en/films/negative-space/
+- id: AN-007
+  title_en: One Small Step
+  title_zh: 一小步
+  year: 2018
+  medium: 3d_animation
+  runtime_band: 5_to_10_min
+  country_or_region: United States / Chinese American setting
+  creator:
+  - Andrew Chesworth
+  - Bobby Pontillas
+  - Shaofu Zhang
+  recognition:
+  - Academy Award nomination - Best Animated Short Film
+  genre:
+  - family
+  - aspiration
+  - grief
+  dialogue_level: none_or_minimal
+  primary_engine: E09_goal_montage
+  secondary_engine: E06_ordinary_task_hidden_relationship
+  premise_function: 用女儿成为航天员的长期目标串起父亲修鞋、陪伴和被忽视的劳动，让一双双鞋记录成长与失去。
+  dramatic_question: 女孩能否实现航天梦想，同时在失去父亲前看见一直支撑她的劳动？
+  protagonist_goal: 成为航天员。
+  false_strategy_or_blind_spot: 把目标当作个人意志的成果，逐渐忽视父亲持续但低调的支持。
+  rule_or_constraint: 目标需要多年训练；父亲通过修鞋和生活劳动支持；时间不可逆。
+  escalation_pattern:
+  - 童年幻想
+  - 父亲修补装备与鞋
+  - 训练失败
+  - 父亲持续支持
+  - 女儿因挫败和忙碌疏远
+  - 父亲去世
+  - 遗留鞋子重新连接目标
+  - 实现梦想
+  turning_point: 父亲不在后，女儿通过他留下的修补痕迹重新理解自己的成长基础。
+  climax_choice: 她选择继续完成目标，并让父亲的劳动痕迹进入最终成就，而非把梦想丢弃。
+  ending_function:
+  - goal_payoff
+  - object_memory_closure
+  - grief_to_purpose
+  emotional_curve:
+  - 梦想
+  - 努力
+  - 挫败
+  - 疏离
+  - 丧失
+  - 重新理解
+  - 成就与思念
+  visual_hook: 父亲不断修补女儿从童年到成年的鞋，最终航天靴也带着他的痕迹。
+  medium_advantage:
+  - 动画可快速跨越多年并保持物件视觉母题
+  - 无对白蒙太奇突出劳动动作
+  - 夸张但具体的航天梦想具有视觉吸引力
+  virality_triggers:
+  - 父女关系
+  - 梦想成长
+  - 物件回收
+  - 无对白
+  - 情绪累积
+  production_profile:
+    character_load: two_primary_across_ages
+    location_load: multiple_over_time
+    asset_complexity: high
+    performance_dependency: high
+    dialogue_lipsync_risk: none
+    ai_feasibility: medium_to_low
+    main_generation_risks:
+    - 年龄阶段一致性
+    - 大量服装和场景
+    - 父亲劳动蒙太奇
+    - 航天镜头
+    - 避免套路催泪
+  reusable_principles:
+  - 长期目标片必须让支持者通过持续劳动参与，而非只说鼓励台词。
+  - 选择一个会随年龄变化、能保存修补痕迹的物件作为时间轴。
+  - 丧失后的理解应改变主角接下来如何完成目标。
+  - 蒙太奇中的每一次重复都要改变技术、关系或距离。
+  anti_copy_boundary:
+  - 不要复制华裔女孩航天梦、父亲修鞋、去世后通过鞋实现梦想。
+  - 不要把职业和梦想换名词后保留同样蒙太奇。
+  - 新故事需改变目标、支持劳动、关系盲点和最终成果载体。
+  best_for_prompts:
+  - 成长蒙太奇
+  - 父女关系
+  - 物件时间轴
+  - 梦想与丧失
+  weak_imitation_symptoms:
+  - 父母只是默默牺牲
+  - 主角成功即自动表达爱
+  - 时间跳跃只靠换衣服和配乐
+  editorial_confidence: high
+  source_urls:
+  - https://vimeo.com/255698341
+  - https://www.oscars.org/news/91st-oscarsr-nominations-announced
+- id: AN-008
+  title_en: In a Heartbeat
+  title_zh: 心跳
+  year: 2017
+  medium: 3d_animation
+  runtime_band: under_5_min
+  country_or_region: United States
+  creator:
+  - Beth David
+  - Esteban Bravo
+  recognition:
+  - Student animated short with major online reach
+  genre:
+  - romance
+  - coming_out
+  - visual_metaphor
+  dialogue_level: none
+  primary_engine: E03_visualized_inner_life
+  secondary_engine: E11_identity_performance_loss_of_control
+  premise_function: 让男孩压抑的爱意以一颗自主行动的心脏跳出身体，公开追逐他喜欢的人。
+  dramatic_question: 男孩能否控制泄露秘密的心，还是必须接受感情被看见的风险？
+  protagonist_goal: 隐藏自己对另一个男孩的喜欢，避免公开尴尬和拒绝。
+  false_strategy_or_blind_spot: 把真实感情当作必须压住、藏回身体的失控物。
+  rule_or_constraint: 心脏拥有独立动作冲动，会朝喜欢的人移动；公共环境放大暴露风险。
+  escalation_pattern:
+  - 远处暗恋
+  - 心脏脱离身体
+  - 追逐与拉扯
+  - 在公共场合暴露
+  - 心被撕裂
+  - 对方主动回应并修复
+  turning_point: 隐藏行为造成心脏真正破裂，控制秘密的代价变得可见。
+  climax_choice: 主角不再能独自恢复；对方选择捡起并回应这份暴露的感情。
+  ending_function:
+  - metaphor_completion
+  - romantic_acceptance
+  - visual_healing
+  emotional_curve:
+  - 暗恋甜蜜
+  - 慌张
+  - 喜剧追逐
+  - 羞耻
+  - 心碎
+  - 温柔接受
+  visual_hook: 一颗红色卡通心脏从男孩胸口跳出，拖着他追向喜欢的人。
+  medium_advantage:
+  - 动画能把心脏变成有欲望的角色
+  - 身体夸张不需要解释生理逻辑
+  - 无对白能把敏感身份体验转化为普遍可读动作
+  virality_triggers:
+  - 一句话可视化
+  - 可爱角色
+  - 代表性意义
+  - 极短情绪弧
+  - 无对白跨语言
+  production_profile:
+    character_load: two_primary_small_crowd
+    location_load: school_campus
+    asset_complexity: medium
+    performance_dependency: high
+    dialogue_lipsync_risk: none
+    ai_feasibility: high
+    main_generation_risks:
+    - 心脏和身体连接
+    - 追逐空间
+    - 群体目光
+    - 感情表达不能幼稚化
+  reusable_principles:
+  - 把角色最想隐藏的情感变成最不服从他的独立实体。
+  - 隐喻实体必须拥有简单、清楚且与人物相反的目标。
+  - 公共空间能把内心冲突外化成社会风险。
+  - 结尾的修复动作应直接作用于前面受损的隐喻物。
+  anti_copy_boundary:
+  - 不要复制跳出胸口的心脏追逐暗恋对象。
+  - 不要把心换成脑、灵魂或小动物后保留相同追逐。
+  - 新可视化内心故事需改变实体、冲突目标和损伤修复方式。
+  best_for_prompts:
+  - 可视化情绪
+  - 极短爱情
+  - 无对白
+  - 身份暴露
+  weak_imitation_symptoms:
+  - 情绪实体只卖萌
+  - 公共羞耻没有具体后果
+  - 对方最后突然接受而无先前观察
+  editorial_confidence: high
+  source_urls:
+  - https://vimeo.com/227690432
+  - https://inaheartbeat-film.tumblr.com/post/163639403687/in-a-heartbeat-animated-short-film-2017-a
+- id: AN-009
+  title_en: Alike
+  title_zh: 父与子
+  year: 2015
+  medium: 3d_animation
+  runtime_band: 5_to_10_min
+  country_or_region: Spain
+  creator:
+  - Daniel Martínez Lara
+  - Rafa Cano Méndez
+  recognition:
+  - Goya Award winner - Best Animated Short Film
+  - Official Vimeo channel reports multi-million views
+  genre:
+  - family
+  - social_allegory
+  - creativity
+  dialogue_level: none
+  primary_engine: E03_visualized_inner_life
+  secondary_engine: E13_repeated_routine_shift
+  premise_function: 用角色身体颜色的消失与恢复，把父亲在机械社会中压抑儿子创造力、也耗损自己的过程可视化。
+  dramatic_question: 父亲会继续把儿子训练成适应灰色秩序的人，还是承认自己也需要被创造力重新激活？
+  protagonist_goal: 让儿子按时上学、遵守标准路径并获得他认为安全的未来。
+  false_strategy_or_blind_spot: 把服从和正确路径等同于爱与成功，忽略儿子生命力正在消失。
+  rule_or_constraint: 城市和制度让人逐渐失去颜色；艺术、树与亲密动作恢复颜色。
+  escalation_pattern:
+  - 建立彩色父子与灰色城市
+  - 父亲纠正儿子偏离
+  - 儿子在学校逐渐褪色
+  - 父亲工作中同样耗损
+  - 儿子不再回应艺术
+  - 父亲打破日常路线恢复连接
+  turning_point: 父亲发现儿子已不再被曾经喜欢的艺术唤醒，意识到自己的纠正正在造成真实丧失。
+  climax_choice: 他选择违反时间表与社会路径，以自己的身体和行动保护孩子的创造力。
+  ending_function:
+  - visual_state_restoration
+  - parental_change
+  - hopeful_release
+  emotional_curve:
+  - 温暖
+  - 机械重复
+  - 焦虑
+  - 灰暗
+  - 醒悟
+  - 重新连接
+  visual_hook: 彩色父子每天穿过灰色人群，随后孩子的颜色在学校里一点点消失。
+  medium_advantage:
+  - 动画可让颜色直接成为生命状态
+  - 重复城市路径构成制度寓言
+  - 角色造型简化后动作和色彩变化更集中
+  virality_triggers:
+  - 无对白
+  - 教育共鸣
+  - 直观色彩隐喻
+  - 父子情感
+  - 社会讨论
+  production_profile:
+    character_load: two_primary_large_repeated_crowd
+    location_load: city_school_office
+    asset_complexity: medium_to_high
+    performance_dependency: medium
+    dialogue_lipsync_risk: none
+    ai_feasibility: medium
+    main_generation_risks:
+    - 颜色状态连续性
+    - 群体重复
+    - 路线蒙太奇
+    - 隐喻不能过于广告化
+  reusable_principles:
+  - 抽象状态视觉化后，必须有清晰可观察的变化规则。
+  - 父母错误策略应来自保护愿望，而非简单反派化。
+  - 重复日常要同时展示孩子和成人都被同一制度消耗。
+  - 高潮由父亲主动改变自己的行为，而不是只鼓励孩子坚持梦想。
+  anti_copy_boundary:
+  - 不要复制灰色城市、角色褪色和街头小提琴家恢复颜色。
+  - 不要把颜色换成光或植物后保留同一教育寓言。
+  - 新视觉状态要绑定另一种具体关系行为和制度压力。
+  best_for_prompts:
+  - 色彩隐喻
+  - 教育与创造力
+  - 父子无对白
+  - 重复日常
+  weak_imitation_symptoms:
+  - 社会全灰、主角有颜色的陈旧视觉
+  - 父亲突然理解而无具体触发
+  - 艺术天然正确、秩序天然邪恶
+  editorial_confidence: high
+  source_urls:
+  - https://www.alike.es/
+  - https://www.premiosgoya.com/pelicula/alike/
+  - https://vimeo.com/194276412
+- id: AN-010
+  title_en: A Single Life
+  title_zh: 一生
+  year: 2014
+  medium: 3d_animation
+  runtime_band: under_5_min
+  country_or_region: Netherlands
+  creator:
+  - Joris Oprins
+  - Job Roggeveen
+  - Marieke Blaauw
+  recognition:
+  - Academy Award nomination - Best Animated Short Film
+  genre:
+  - dark_comedy
+  - time
+  - high_concept
+  dialogue_level: none_or_minimal
+  primary_engine: E01_abnormal_tool_backfire
+  secondary_engine: E14_impossible_trade
+  premise_function: 把唱针在一张唱片上的移动直接绑定到女主人公人生时间，让她通过拖动播放位置试用、享乐并误操作自己的一生。
+  dramatic_question: 当一个人可以像播放音乐一样跳转生命，她能否控制好奇和欲望，还是会把人生变成不可恢复的操作失误？
+  protagonist_goal: 理解唱片作用，并利用它跳过等待、获得想要的人生阶段或结果。
+  false_strategy_or_blind_spot: 把人生阶段视为可随意访问的内容，忽略身体与时间跳转的不可逆风险。
+  rule_or_constraint: 唱针位置对应生命年龄；拖动立即改变身体状态；唱片结束意味着生命结束。
+  escalation_pattern:
+  - 收到唱片
+  - 小幅跳转验证
+  - 跨阶段试用
+  - 用规则获取利益
+  - 误触或过度移动
+  - 唱片结束
+  turning_point: 主角从小心验证转为主动用工具跳过人生过程。
+  climax_choice: 她继续操作唱针寻求更理想位置，最终失去对终点的安全距离。
+  ending_function:
+  - comic_backfire
+  - mortality_sting
+  - rule_completion
+  emotional_curve:
+  - 好奇
+  - 惊喜
+  - 投机快感
+  - 慌乱
+  - 黑色幽默
+  visual_hook: 一张普通黑胶唱片的播放位置，瞬间改变坐在房间里的女人年龄与人生状态。
+  medium_advantage:
+  - 动画能快速、清晰地完成年龄和身体变化
+  - 夸张时间跳转保持喜剧节奏
+  - 单房间和单道具集中高概念
+  virality_triggers:
+  - 一句话概念
+  - 极短
+  - 规则直观
+  - 黑色结尾
+  - 跨语言
+  production_profile:
+    character_load: one_primary
+    location_load: single_room
+    asset_complexity: medium_age_variants
+    performance_dependency: medium
+    dialogue_lipsync_risk: none
+    ai_feasibility: high
+    main_generation_risks:
+    - 年龄变体身份一致
+    - 唱针位置与时间对应
+    - 快速转变可读性
+    - 不要复制黑洞式反噬节拍
+  reusable_principles:
+  - 高概念道具的控制界面应直接可见，让观众先于角色推断风险。
+  - 时间跳转故事不必展示世界观，只需展示选择与身体后果。
+  - 每次试用要让人物更大胆、更依赖捷径。
+  - 终点应是规则自然边界，而非额外惩罚。
+  anti_copy_boundary:
+  - 不要复制唱片唱针控制年龄和生命结束。
+  - 不要把唱片换成进度条、遥控器后保留相同生命跳转。
+  - 新时间工具必须有新的控制隐喻、欲望用途和终点后果。
+  best_for_prompts:
+  - 极短高概念动画
+  - 时间规则
+  - 单角色单场景
+  - 黑色幽默
+  weak_imitation_symptoms:
+  - 角色只是随机测试不同年龄
+  - 结尾单纯老死
+  - 没有把工具用于具体欲望
+  editorial_confidence: high
+  source_urls:
+  - https://vimeo.com/225249697
+  - https://www.oscars.org/oscars/ceremonies/2015

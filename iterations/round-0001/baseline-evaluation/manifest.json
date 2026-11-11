@@ -1,0 +1,22 @@
+{
+  "mode": "development",
+  "sequence": 1,
+  "candidate_fingerprint": "b485339a26c0ef160a57af4b177286e8a0084775c0edbcf075b9db44ae3e3589",
+  "stories": [
+    {
+      "id": "S01",
+      "version": "baseline",
+      "brief_id": "T01",
+      "pair_id": null,
+      "source": "stories/S01.md"
+    },
+    {
+      "id": "S02",
+      "version": "baseline",
+      "brief_id": "T01",
+      "pair_id": null,
+      "source": "stories/S02.md"
+    }
+  ],
+  "unresolved_issues": []
+}

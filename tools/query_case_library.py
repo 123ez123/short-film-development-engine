@@ -79,7 +79,10 @@ def compact_case(case: dict[str, Any]) -> dict[str, Any]:
         "primary_engine": case.get("primary_engine"),
         "secondary_engine": case.get("secondary_engine"),
         "dialogue_level": case.get("dialogue_level"),
+        "escalation_pattern": case.get("escalation_pattern"),
         "ending_function": case.get("ending_function"),
+        "medium_advantage": case.get("medium_advantage"),
+        "production_profile": case.get("production_profile"),
         "ai_feasibility": case.get("production_profile", {}).get("ai_feasibility"),
         "reusable_principles": case.get("reusable_principles"),
         "anti_copy_boundary": case.get("anti_copy_boundary"),
@@ -88,6 +91,10 @@ def compact_case(case: dict[str, Any]) -> dict[str, Any]:
 
 def print_text(cases: list[dict[str, Any]], compact: bool = True) -> None:
     for item in cases:
+        # 完整模式必须保留全部字段，不能只打印作品身份后就丢失正文。
+        if not compact:
+            print(yaml.safe_dump(item, allow_unicode=True, sort_keys=False, width=110))
+            continue
         case = compact_case(item) if compact else item
         print(f"\n[{case.get('id')}] {case.get('title', item.get('title_zh'))}")
         print(f"媒介：{case.get('medium')} | 主发动机：{case.get('primary_engine')}")
@@ -99,6 +106,14 @@ def print_text(cases: list[dict[str, Any]], compact: bool = True) -> None:
             print("不可复制边界：")
             for boundary in case.get("anti_copy_boundary", []):
                 print(f"  - {boundary}")
+            # 与 Skill 要求的六类必读字段保持一致，便于真正交叉研究。
+            for field, label in (("escalation_pattern", "升级模式"),
+                                 ("ending_function", "结尾功能"),
+                                 ("medium_advantage", "媒介优势"),
+                                 ("production_profile", "制作画像")):
+                print(f"{label}：")
+                print(yaml.safe_dump(case.get(field), allow_unicode=True,
+                                     sort_keys=False, width=110).rstrip())
 
 
 def main() -> int:

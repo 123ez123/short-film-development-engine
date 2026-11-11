@@ -1,0 +1,12 @@
+{
+  "algorithm": "sha256",
+  "files": {
+    "SKILL.md": "1ec113aca006204dedbcf29970cc86b9bc75fb239325188b6876d3a6c367d5da",
+    "references/scene-pressure-and-ending.md": "4dc9ec8f2faa78bb431723b4b159b2354cf5a7634c4bbbe49577a2aeb18c9a0d",
+    "references/short-film-case-library_v1.0.yaml": "0da34fd2eb0415bc47de76db6c6af94811a88e120d34a91a2df3da034bc752c6",
+    "tools/evaluate_iteration.py": "8c631f7a809cbe4f167ab74b786873a28c497c3ac1c3d31be57086363fff2657",
+    "tools/query_case_library.py": "7d0a737055ed4d443f5ef24f41900bfd6ab3945fe64563c57770f20186755f62"
+  },
+  "fingerprint": "72114853200669a3361583936564fde1940be10b15d55767aee15a12ff940776",
+  "schema_version": 1
+}

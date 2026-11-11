@@ -1,0 +1,6 @@
+{
+  "command": "skill-creator/scripts/quick_validate.py .",
+  "returncode": 1,
+  "stdout": "Unexpected key(s) in SKILL.md frontmatter: language, version. Allowed properties are: allowed-tools, description, license, metadata, name\n",
+  "stderr": ""
+}

@@ -1,0 +1,66 @@
+[
+  {
+    "command": [
+      "python3",
+      "tools/query_case_library.py",
+      "--keyword",
+      "单场景 无对白 高概念",
+      "--max-results",
+      "5",
+      "--format",
+      "json"
+    ],
+    "count": 1,
+    "ids": [
+      "LA-001"
+    ]
+  },
+  {
+    "command": [
+      "python3",
+      "tools/query_case_library.py",
+      "--keyword",
+      "亲情 无对白 隐喻",
+      "--max-results",
+      "5",
+      "--format",
+      "json"
+    ],
+    "count": 1,
+    "ids": [
+      "AN-001"
+    ]
+  },
+  {
+    "command": [
+      "python3",
+      "tools/query_case_library.py",
+      "--keyword",
+      "动物 无对白 成长",
+      "--max-results",
+      "5",
+      "--format",
+      "json"
+    ],
+    "count": 1,
+    "ids": [
+      "AN-002"
+    ]
+  },
+  {
+    "command": [
+      "python3",
+      "tools/query_case_library.py",
+      "--keyword",
+      "错误 信念 后果",
+      "--max-results",
+      "5",
+      "--format",
+      "json"
+    ],
+    "count": 1,
+    "ids": [
+      "LA-004"
+    ]
+  }
+]

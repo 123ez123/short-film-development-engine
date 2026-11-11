@@ -1,0 +1,21 @@
+{
+  "recorded_at_utc": "2026-11-11T15:56:27.987957+00:00",
+  "baseline_commit": "09437051d1ea747555c0c78b7c6bab2c6f0a85d8",
+  "writers": [
+    {
+      "task": "/root/pilot_writer_a",
+      "ownership": "stories/writer-a/"
+    },
+    {
+      "task": "/root/pilot_writer_b",
+      "ownership": "stories/writer-b/"
+    }
+  ],
+  "writer_context": "none: only declared skill, brief, necessary cases/tools",
+  "runtime_model": "inherited; exact model id not exposed",
+  "seed": "not exposed",
+  "temperature": "not exposed",
+  "token_usage": "not exposed",
+  "timing_note": "工具及协作系统未提供完整逐任务计时，文件时间仅是观测时间，不是模型推理耗时。",
+  "task_template": "先读AGENTS.md、SKILL.md和briefs/T01.md；独立一次完整开发；只写指定作者目录；不得读他人故事/评审/计划；交付后冻结，不再修改；完成只回文件路径、片名、字数及实际检索/受阻项。"
+}
