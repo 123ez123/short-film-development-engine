@@ -394,6 +394,19 @@ class EvaluationTests(unittest.TestCase):
         self.update_review(run, 1, lambda d: d["reviews"][0]["score_evidence"].update(concept="01—02场的单条证据仍有效"))
         self.assertTrue(engine.evaluate_manifest(run / "manifest.json")["passed"])
 
+    def test_optional_issue_classification_preserves_original_review(self):
+        run = self.make_run(1)
+        for classification in ("explicit_contradiction", "information_gap", "aesthetic_judgment"):
+            with self.subTest(classification=classification):
+                self.update_review(run, 0, lambda d: d["reviews"][0]["issues"][0].update(classification=classification))
+                path = run / "screenwriting.json"
+                before = path.read_bytes()
+                result = engine.evaluate_manifest(run / "manifest.json")
+                self.assertTrue(result["passed"])
+                self.assertEqual(path.read_bytes(), before)
+        self.update_review(run, 0, lambda d: d["reviews"][0]["issues"][0].update(classification="unrecognized"))
+        self.assert_error(run, "unknown issue classification")
+
     def test_unknown_and_missing_metadata_fail_closed(self):
         mutations = [lambda m: m.update(kind="unknown"),
                      lambda m: m.update(schema_version=2),

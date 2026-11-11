@@ -159,7 +159,12 @@ def validate_review(review: Any, role: str) -> dict[str, Any]:
     issues = array(review["issues"], f"{label}.issues")
     require(len(issues) >= 2, f"{label}: at least two issues required")
     for issue in issues:
-        object_keys(issue, {"severity", "evidence", "problem"}, f"{label}.issue")
+        object_keys(issue, {"severity", "evidence", "problem"}, f"{label}.issue",
+                    {"classification"})
+        if "classification" in issue:
+            require(issue["classification"] in (
+                "explicit_contradiction", "information_gap", "aesthetic_judgment"),
+                f"{label}: unknown issue classification")
         require(issue["severity"] in ("blocker", "major", "minor"),
                 f"{label}: unknown issue severity")
         nonempty(issue["evidence"], f"{label}.issue.evidence")
