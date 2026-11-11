@@ -1,0 +1,136 @@
+{
+  "schema_version": 1,
+  "kind": "candidate",
+  "round": 3,
+  "version": {
+    "path": "version.json",
+    "sha256": "e8b8b2052b08d8d98bdcb11ca48a93a5838f3da684c606eb64162e6365f6ac46"
+  },
+  "stories": [
+    {
+      "id": "T05",
+      "path": "stories/T05.md",
+      "sha256": "53f5ecdd1733e7f7d3d87ac2023b6bea9c5f0809b0ecd2fd73d84e20f3f60858",
+      "brief": {
+        "path": "T05-brief.md",
+        "sha256": "8b238215683167e440962563abde594e60b136961116d70a5cb29f82007bbd49"
+      }
+    },
+    {
+      "id": "T06",
+      "path": "stories/T06.md",
+      "sha256": "102f1fa7ac02263af23f86d43bb06fa9e1e9bafca4ede9f9c2a29c1d1cbe16e8",
+      "brief": {
+        "path": "T06-brief.md",
+        "sha256": "0b0d23a808c8f90f83a951866d3f893af5ae464fb60969477c6bd770ac667a3c"
+      }
+    }
+  ],
+  "reviews": [
+    {
+      "role": "screenwriting",
+      "path": "reviews/script.json",
+      "sha256": "d359ceb7da88e84bb060e1f09dd134c1ff455d66316880be9022857dc72f7dd9"
+    },
+    {
+      "role": "direction_audience",
+      "path": "reviews/direct.json",
+      "sha256": "433398d04e5487ade24817e2b7c547def32442819f8db1bf14d7059a47811080"
+    },
+    {
+      "role": "development_production",
+      "path": "reviews/produce.json",
+      "sha256": "5328140f76c2ee3a04a55230ec3521e95f890e2e912251ef62f03bb0aa95a0bb"
+    }
+  ],
+  "lead": {
+    "name": "root",
+    "constraints": [
+      {
+        "story_id": "T05",
+        "checks": {
+          "runtime": {
+            "passed": true,
+            "evidence": "七场现场执行、抽奖摆拍、签收冲突及撤场，可支撑7—9分钟，作者估8分15秒属文本估时。"
+          },
+          "characters": {
+            "passed": true,
+            "evidence": "罗鸣、田敏、小戴三名出镜角色。"
+          },
+          "locations": {
+            "passed": true,
+            "evidence": "同一商场活动区域，远处顾客仅环境声音。"
+          },
+          "medium": {
+            "passed": true,
+            "evidence": "真人低成本场地、手机与纸单、音效器，喜剧动作与劳动关系冲突可拍。"
+          },
+          "prohibitions": {
+            "passed": true,
+            "evidence": "未把身份群体统一反派，没有金主救场或社会问题总结演讲。"
+          },
+          "complete_script": {
+            "passed": true,
+            "evidence": "01—07场完整任务、升级、选择和职业后果。"
+          },
+          "originality": {
+            "passed": true,
+            "evidence": "单票搅奖、假掌声、领奖签收与空场全景相互参与因果，有限核查未见标志性复刻。"
+          },
+          "causality": {
+            "passed": true,
+            "evidence": "假观众换得下一班→领奖资料要求实际签收→场务拒签→自签及真顾客办法失败→主角放弃未来班次。"
+          },
+          "ending_setup": {
+            "passed": true,
+            "evidence": "人员表、四百元现班工资和掌声音效在开场已建立，末段真实收场与继续给替班者技术帮助延续已有关系。"
+          }
+        }
+      },
+      {
+        "story_id": "T06",
+        "checks": {
+          "runtime": {
+            "passed": true,
+            "evidence": "七场回声测试、搬运与认音可按5—7分钟动画呈现，重复听声的实际节奏仍待动态分镜。"
+          },
+          "characters": {
+            "passed": true,
+            "evidence": "许川与乔玲两人，旧录音为许川自身声音。"
+          },
+          "locations": {
+            "passed": true,
+            "evidence": "失物仓库及装卸前室两个空间。"
+          },
+          "medium": {
+            "passed": true,
+            "evidence": "二维动画科幻，八格光环、手套UI及道具声音为表现方式，低对白。"
+          },
+          "prohibitions": {
+            "passed": true,
+            "evidence": "无逝者复活、失忆、梦境或新增万能功能。"
+          },
+          "complete_script": {
+            "passed": true,
+            "evidence": "01—07场完整故事及结局，存档与当下协作间有主动选择。"
+          },
+          "originality": {
+            "passed": true,
+            "evidence": "铃的门楔用途、闭门器与防滑棱声音构成具体揭示，有限核查未见标志性复刻。"
+          },
+          "causality": {
+            "passed": true,
+            "evidence": "反复回放保持同一片段，但旧主人检视摇铃后是否更新的时点未清楚定义。三评及负责人均将其视为重大规则信息缺口而非已证实硬矛盾，保留相应低分。"
+          },
+          "ending_setup": {
+            "passed": true,
+            "evidence": "铃口磨痕、橡胶和三下闷响先出现，门底及防滑棱重现来源；物品领回后失去回放资格由01场杯子展示。"
+          }
+        }
+      }
+    ],
+    "hard_failures": [],
+    "adjudications": [],
+    "disagreements": []
+  }
+}
