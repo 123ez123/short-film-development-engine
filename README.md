@@ -15,7 +15,7 @@ v1.7 补充能力与程序的状态变化检查，并在支持子agent的环境�
 测试故事提交后冻结。反馈用于修改引擎，随后由独立写作 agent 用新简报生成。每轮两篇故事、三名独立上下文 AI 评审，按固定标准检验同一版本连续三轮通过。
 
 ```bash
-python -m unittest discover -s tests -p test_evaluate_story_runs.py
+python -m unittest discover -s tests -p 'test_*.py'
 python tools/evaluate_story_runs.py tests/evaluation/runs
 ```
 
@@ -32,26 +32,26 @@ v1.2 在 v1.1 的案例检索与原创性审查基础上，新增了真实原创
 ## 文件结构
 
 ```text
-short-film-development-engine-v1.2/
+short-film-development-engine/
 ├── SKILL.md
 ├── README.md
+├── requirements.txt
 ├── references/
-│   └── short-film-case-library_v1.0.yaml
+│   ├── short-film-case-library_v1.0.yaml
+│   ├── story-quality-gates.md
+│   └── development-research.md
 ├── tools/
-│   └── query_case_library.py
+│   ├── query_case_library.py
+│   └── evaluate_story_runs.py
 ├── tests/
 │   ├── validate_library.py
-│   ├── retrieval-smoke-tests.md
-│   └── original-development-test-01.md
-└── projects/
-    └── 01-silent-custodian/
-        ├── 01-concept-development.md
-        ├── 02-story-development.md
-        ├── 03-screenplay.md
-        └── 04-production-bridge.md
+│   ├── test_evaluate_story_runs.py
+│   ├── test_query_full.py
+│   └── evaluation/             # 计划、评分表、原始证据与迭代日志
+└── projects/                   # 原有示例项目
 ```
 
-## 本次原创压力测试
+## 原始 v1.2 示例压力测试
 
 测试简报：开发一部4—6分钟、低对白、跨文化可理解、适合AI动画制作的原创短片；主要角色不超过2个，主要地点不超过3个；禁用梦境、突然死亡、疾病催泪、失忆、孤独机器人等快捷按钮。
 

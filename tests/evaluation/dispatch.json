@@ -1,0 +1,69 @@
+{
+  "runner": "Codex conversation collaboration tools",
+  "fork_turns": "none",
+  "model_override": false,
+  "review_mode": "fresh independent AI contexts with role-specific reading; shared model family, not human professionals",
+  "lead": "/root",
+  "runs": {
+    "baseline": {
+      "generation_commit": "09437051d1ea747555c0c78b7c6bab2c6f0a85d8",
+      "writers": {
+        "B01": "/root/baseline_writer_a",
+        "B02": "/root/baseline_writer_b"
+      },
+      "reviewers": {
+        "screenwriting": "/root/judge_p01_script",
+        "direction_audience": "/root/judge_p01_direct",
+        "development_production": "/root/judge_p01_produce"
+      },
+      "internal_reader": null
+    },
+    "round01": {
+      "generation_commit": "33381a6",
+      "writers": {
+        "T01": "/root/writer_t01",
+        "T02": "/root/writer_t02"
+      },
+      "reviewers": {
+        "screenwriting": "/root/judge_p02_script",
+        "direction_audience": "/root/judge_p02_direct",
+        "development_production": "/root/judge_p02_produce"
+      },
+      "internal_reader": null
+    },
+    "round02-v15": {
+      "generation_commit": "42bbd92",
+      "writers": {
+        "T04": "/root/writer_t04_v15",
+        "T07": "/root/writer_t07_v15"
+      },
+      "reviewers": {
+        "screenwriting": "/root/judge_p03_script",
+        "direction_audience": "/root/judge_p03_direct",
+        "development_production": "/root/judge_p03_produce"
+      },
+      "internal_reader": null
+    },
+    "round03": {
+      "generation_commit": "607c4d0",
+      "writers": {
+        "T05": "/root/writer_t05_v16",
+        "T06": "/root/writer_t06_v16"
+      },
+      "reviewers": {
+        "screenwriting": "/root/judge_p04_script",
+        "direction_audience": "/root/judge_p04_direct",
+        "development_production": "/root/judge_p04_produce"
+      },
+      "internal_reader": null
+    }
+  },
+  "diagnostics": {
+    "early-v14-T03": {
+      "writer": "/root/writer_t03",
+      "generation_commit": "33381a6",
+      "counted": false,
+      "reason": "Old-version generation started before prior round concluded; archived without external scoring and excluded after version change."
+    }
+  }
+}
