@@ -34,6 +34,10 @@ Scriptnotes第714期强调开场通过与人物相关的具体喜剧事件建立
 
 Scriptnotes第360期区分交代人物身份关系与通过互动使关系发生变化，强调人物片刻须参与故事推进；第411期与Katie Silberman讨论双方彼此需要什么，以及对一个特定的人会显露怎样不同的一面。项目据此将个人物件偏好与关系期待分开核对，并合入已有概念试演、交锋及B读者任务。该条件化检查是工程推论，不要求所有故事增加共同往事、平分过错或达成和解，也不强迫单人故事添加第二人。[Scriptnotes 360 — Relationships](https://johnaugust.com/2018/scriptnotes-ep-360-relationships-transcript)、[Scriptnotes 411 — Setting It Up](https://johnaugust.com/2019/scriptnotes-ep-411-setting-it-up-with-katie-silberman-transcript)
 
+## 动作的理解顺序与观看感受
+
+Scriptnotes第463期通过不同剧本讨论动作如何形成可见、可听的行为，强调清楚的动作和声音关系，也承认有意短暂迷失可以服务于特定体验；第53期提醒动作文字应传达观看时的感受，避免信息顺序迫使读者反复重建脑中的画面。项目据此在现有试摆与B读者中区分技术可行与即时可读，保留顺读时的体验疑点。对重复段落和尾声的取舍同时沿用场景删减方法；不是规定镜头数、统一节奏或排除复杂场面。[Scriptnotes 463 — Writing Action](https://johnaugust.com/2020/scriptnotes-episode-463-writing-action-transcript)、[Scriptnotes 53 — Action](https://johnaugust.com/2012/scriptnotes-ep-53-action-is-more-than-just-gunfights-and-car-chases-transcript)
+
 ## 适用边界
 
 来源支持开发方法，未验证本项目的评分阈值。85 分与连续三轮规则是本次工程验收约定。真实观众反应、职业买家判断和影片制作效果均需对应实践证据。
