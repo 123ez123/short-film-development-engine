@@ -38,6 +38,10 @@ Scriptnotes第360期区分交代人物身份关系与通过互动使关系发生
 
 Scriptnotes第463期通过不同剧本讨论动作如何形成可见、可听的行为，强调清楚的动作和声音关系，也承认有意短暂迷失可以服务于特定体验；第53期提醒动作文字应传达观看时的感受，避免信息顺序迫使读者反复重建脑中的画面。项目据此在现有试摆与B读者中区分技术可行与即时可读，保留顺读时的体验疑点。对重复段落和尾声的取舍同时沿用场景删减方法；不是规定镜头数、统一节奏或排除复杂场面。[Scriptnotes 463 — Writing Action](https://johnaugust.com/2020/scriptnotes-episode-463-writing-action-transcript)、[Scriptnotes 53 — Action](https://johnaugust.com/2012/scriptnotes-ep-53-action-is-more-than-just-gunfights-and-car-chases-transcript)
 
+## 概念与故事推进的联系
+
+Scriptnotes第610期区分事件层面的前提与人物情感上的核心问题，强调两者应相互服务；第65期讨论整体剧本的内部逻辑及动作段落如何真正推进人物与故事，而非只积累发生过的事。项目据此在已有三段试演中检查特殊情境是否继续影响选择与后果，并在规则台账区分能力范围和已建立的行为联系。具体检查与风险复核是本项目推论，不把长片的幅度要求套成短片硬指标，也不要求恐怖解释未知来源。[Scriptnotes 610 — The Premise](https://johnaugust.com/2023/scriptnotes-episode-610-the-premise-transcript)、[Scriptnotes 65 — The Next 117 Pages](https://johnaugust.com/2012/scriptnotes-ep-65-the-next-117-pages-transcript)
+
 ## 适用边界
 
 来源支持开发方法，未验证本项目的评分阈值。85 分与连续三轮规则是本次工程验收约定。真实观众反应、职业买家判断和影片制作效果均需对应实践证据。
