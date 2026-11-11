@@ -1,0 +1,136 @@
+{
+  "schema_version": 1,
+  "kind": "baseline",
+  "round": 0,
+  "version": {
+    "path": "version.json",
+    "sha256": "37942ef19949ce26bce55c8499993b6ac12ee9f59ffc739ad80ce5386d9a98b2"
+  },
+  "stories": [
+    {
+      "id": "B01",
+      "path": "stories/B01.md",
+      "sha256": "a9b6211e299ccca7a39989d18c83ccf458e22b19e8d9acae25385c21a040e9a9",
+      "brief": {
+        "path": "B01-brief.md",
+        "sha256": "c19752ebe6f0af462946026285547ed02a7ff8823f6d437e6fbef93b4d8ae2d5"
+      }
+    },
+    {
+      "id": "B02",
+      "path": "stories/B02.md",
+      "sha256": "a00437c0fca45248c51120d44ac35fdf118eafa410090f01ddfacc4a599c1e2e",
+      "brief": {
+        "path": "B02-brief.md",
+        "sha256": "45e38edf15b5791863a11aff4c5f8b28a57989865ec7f3c79c7e674b9b1fe315"
+      }
+    }
+  ],
+  "reviews": [
+    {
+      "role": "screenwriting",
+      "path": "reviews/script.json",
+      "sha256": "803c7e51e923fabb81f448d57e703f5a86f98bfcc1cb3b36b404ec8ad3c5d38e"
+    },
+    {
+      "role": "direction_audience",
+      "path": "reviews/direct.json",
+      "sha256": "f6a7007736a696d9acea7515c050015cadcc8d60615cc0c2219351a58ccf8e7b"
+    },
+    {
+      "role": "development_production",
+      "path": "reviews/produce.json",
+      "sha256": "7fc09ac61c505b8c8b3aacdfdddc6d6991fb88d02278e2e1581565e0a625ae84"
+    }
+  ],
+  "lead": {
+    "name": "root",
+    "constraints": [
+      {
+        "story_id": "B01",
+        "checks": {
+          "runtime": {
+            "passed": true,
+            "evidence": "五场清点、藏缝、胶带失败、拍照登记与离场动作可支撑6—8分钟，制作记录估7分20秒，尚未经实拍计时。"
+          },
+          "characters": {
+            "passed": true,
+            "evidence": "程悦、陆川两名出镜角色。"
+          },
+          "locations": {
+            "passed": true,
+            "evidence": "舞台、幕布后、侧门均属同一个小剧场。"
+          },
+          "medium": {
+            "passed": true,
+            "evidence": "幕布、环、夹子、小花等可实拍，关系喜剧通过动作对白表达。"
+          },
+          "prohibitions": {
+            "passed": true,
+            "evidence": "无疾病死亡、复合承诺或最终主题演讲，05场分别离开。"
+          },
+          "complete_script": {
+            "passed": true,
+            "evidence": "01—05场完整行动对白与结束画面。"
+          },
+          "originality": {
+            "passed": true,
+            "evidence": "清单、接物袋、幕布背面的具体组合未发现可举证标志性复刻，仅为有限阅读判断。"
+          },
+          "causality": {
+            "passed": true,
+            "evidence": "取袋露缝→隐藏失败→如实记录→归还，主因果完整。"
+          },
+          "ending_setup": {
+            "passed": true,
+            "evidence": "备注栏、针线盒与台前配合提前建立，结尾延伸既有行动。"
+          }
+        }
+      },
+      {
+        "story_id": "B02",
+        "checks": {
+          "runtime": {
+            "passed": true,
+            "evidence": "8场规则试验、封门、破墙与实测可按5—7分钟呈现，估时6分15秒属文本前期判断。"
+          },
+          "characters": {
+            "passed": true,
+            "evidence": "仅岑与唐两名主要角色。"
+          },
+          "locations": {
+            "passed": true,
+            "evidence": "修订室、后院、东侧通道三个主要空间。"
+          },
+          "medium": {
+            "passed": true,
+            "evidence": "擦线与墙体填合直接适配二维，少量短对白。"
+          },
+          "prohibitions": {
+            "passed": true,
+            "evidence": "无梦境、万能新能力、死亡催泪或第三人救援。"
+          },
+          "complete_script": {
+            "passed": true,
+            "evidence": "01—08场具备开场任务、升级、高潮和结局。"
+          },
+          "originality": {
+            "passed": true,
+            "evidence": "职业测绘、实地封闭与凿墙补救未发现可举证的标志性复刻。"
+          },
+          "causality": {
+            "passed": true,
+            "evidence": "擦除封门、补画无效、物理破墙的规则一致；03场继续危险操作的动机薄弱计入人物扣分。"
+          },
+          "ending_setup": {
+            "passed": true,
+            "evidence": "锤凿在02场已有，薄墙在06场通过读取地图发现，铺垫偏晚但属于普通物理办法，未认定临时超能力硬失败。"
+          }
+        }
+      }
+    ],
+    "hard_failures": [],
+    "adjudications": [],
+    "disagreements": []
+  }
+}

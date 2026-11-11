@@ -1,0 +1,5 @@
+{
+  "references/short-film-case-library_v1.0.yaml": "39c620bd5094e82b48012f13b3b4a281295baf9c592701197ca51802c047326f",
+  "SKILL.md": "fe0ee397af0e374b536c0c4a18636645e28d88028023c3bb7e7402cfee7a2b3d",
+  "tools/query_case_library.py": "7d19cafd5fb7b3b3e0cd3cc1939d22821a3331c6eef86578a80e78a3df6450d6"
+}

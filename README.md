@@ -1,6 +1,19 @@
-# Short Film Development Engine v1.2
+# Short Film Development Engine v1.4
 
 一套面向3—15分钟真人、二维、三维、定格及AI写实短片的故事开发 Skill。
+
+v1.4 依据两篇独立生成故事及三方盲评，加入人物动机反测、普通解法铺垫、双人行动权和结尾精简检查。开发入口仍是 `SKILL.md`。当前运行记录见 `tests/evaluation/evolution-log.md`，验收计划和评分表见同目录。
+
+### 独立测试
+
+测试故事提交后冻结。反馈用于修改引擎，随后由独立写作 agent 用新简报生成。每轮两篇故事、三名独立上下文 AI 评审，按固定标准检验同一版本连续三轮通过。
+
+```bash
+python -m unittest discover -s tests -p test_evaluate_story_runs.py
+python tools/evaluate_story_runs.py tests/evaluation/runs
+```
+
+第二条命令逐项核验原稿与评分哈希，只有证据完整且达到连续通过条件时返回成功。评分体现已执行的文本开发测试，真实观众和买家反馈仍需实践验证。
 
 v1.2 在 v1.1 的案例检索与原创性审查基础上，新增了真实原创项目压力测试后得到的五项能力：
 
