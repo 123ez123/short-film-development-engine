@@ -1,0 +1,136 @@
+{
+  "schema_version": 1,
+  "kind": "candidate",
+  "round": 7,
+  "version": {
+    "path": "version.json",
+    "sha256": "265fe7392adf66289b73dd4644cd695a793d02e97e418811d0fef0f2357f08cf"
+  },
+  "stories": [
+    {
+      "id": "T14",
+      "path": "stories/T14.md",
+      "sha256": "15a1bbcdc3c9b85aa76827c24c1c272ce0f94356281f093dfa1f468e3afd3db6",
+      "brief": {
+        "path": "T14-brief.md",
+        "sha256": "d7d410002e54a8af9b50215ef0b78bf9e00a10f1d75095f66ea7a7f08269ea78"
+      }
+    },
+    {
+      "id": "T15",
+      "path": "stories/T15.md",
+      "sha256": "f91968714db32e5e85cb8b395465ad885900c4629da7557700ba936479ccd9c1",
+      "brief": {
+        "path": "T15-brief.md",
+        "sha256": "bcfaf5372d9b74e3dcd04b539d17bdf26dbff058ee21ea4ded9ee77a560d7236"
+      }
+    }
+  ],
+  "reviews": [
+    {
+      "role": "screenwriting",
+      "path": "reviews/script.json",
+      "sha256": "fa2157f3c9ac17b678399f34efadec9f2e8d12ffcd47fc2240b08b6abb8a3e82"
+    },
+    {
+      "role": "direction_audience",
+      "path": "reviews/direct.json",
+      "sha256": "57292dfee522aa45f2e40e9ed38df77fb69de67f0533f0f296c3c76e7860c2f3"
+    },
+    {
+      "role": "development_production",
+      "path": "reviews/produce.json",
+      "sha256": "9f0dd01534fe465d9cede53de43344f5fc31769df6d4310962d9e67164a323e4"
+    }
+  ],
+  "lead": {
+    "name": "root",
+    "constraints": [
+      {
+        "story_id": "T14",
+        "checks": {
+          "runtime": {
+            "passed": true,
+            "evidence": "七场围绕空箱交接、拍摄、文字核实、交涉及发送真相推进，作者估约7分钟，6—8分钟范围可成立；尚未走戏计时。"
+          },
+          "characters": {
+            "passed": true,
+            "evidence": "王强和顾先生两名出镜角色。林芸仅以预先建立的手机联系人及文字消息出现，没有第三人声演或到场。"
+          },
+          "locations": {
+            "passed": true,
+            "evidence": "同一停车位内静止轿车的车尾、右后门和周边，无行驶或换场。"
+          },
+          "medium": {
+            "passed": true,
+            "evidence": "真人低成本悬疑，车、空箱、手机画面、现金与账单即可执行，手机内容须用受控道具界面。"
+          },
+          "prohibitions": {
+            "passed": true,
+            "evidence": "箱内始终为空；没有尸体、炸弹、梦境、追车或外人到场揭底。顾先生本人承认挪用，信息来自场内问答和已建立的聊天。"
+          },
+          "complete_script": {
+            "passed": true,
+            "evidence": "01—07场任务、意外要求、证词用途、利益胁迫、主动发送事实与放弃当晚收款完整呈现。"
+          },
+          "originality": {
+            "passed": true,
+            "evidence": "通用假见证题材经日期省略、旧账单和空箱的真实现状形成具体两难，有限核查未见标志性复刻。"
+          },
+          "causality": {
+            "passed": true,
+            "evidence": "旧欠费和高额报价先建立；拍摄不带日期的视频可被误称昨夜见证，林芸未在昨夜实际交接现场，王强用自己账单确认没在场。找昨晚司机与只说今天事实均被实际排除。顾以店主自有财物为理由为挪用辩护，仍以欠款控制王强。王强知道收钱会转嫁损失给另一追款者后，拒绝收钱封口并承担继续追债的代价。未宣称视频足以完成司法认定。 三评指出顾在王强明显怀疑后说出完整挪用与转嫁目的的风险动机仍不足；负责人接受这一质量缺口并保留原分，没有把它升级成无法成立的硬矛盾。"
+          },
+          "ending_setup": {
+            "passed": true,
+            "evidence": "01场折叠卡扣、六行账单与厚信封在07场继续可见，发送不是自动追回欠费，空箱留车内、代驾订单取消，代价未被突然补偿。"
+          }
+        }
+      },
+      {
+        "story_id": "T15",
+        "checks": {
+          "runtime": {
+            "passed": true,
+            "evidence": "六场争入阴影、预测摆动、控制铁牌、失去悬挂、合作举牌与尾声，预计约5分钟；精确动作节奏须三维预演验证。"
+          },
+          "characters": {
+            "passed": true,
+            "evidence": "短墩与长梢两只拟人蜥蜴，无其他角色。"
+          },
+          "locations": {
+            "passed": true,
+            "evidence": "旧球场及紧邻围栏区域，所有动作连续可达。"
+          },
+          "medium": {
+            "passed": true,
+            "evidence": "无对白三维喜剧，以尾巴比例、爪势、触碰、投影和金属声叙事；无字铁牌不承担文字解释。"
+          },
+          "prohibitions": {
+            "passed": true,
+            "evidence": "无人类、其他动物、降雨救场或新魔法。风从01场起已存在，只影响同一铁牌摆动。"
+          },
+          "complete_script": {
+            "passed": true,
+            "evidence": "01—06场完整资源竞争、争夺升级、共同失去、主动帮助、互相配合与仍有小摩擦的共处。"
+          },
+          "originality": {
+            "passed": true,
+            "evidence": "争资源后合作是通用结构；粗尾下巴垫、长尾反复扫鼻与最终支肘形成此身体差异的具体喜剧链。有限核查未见标志性复刻。"
+          },
+          "causality": {
+            "passed": true,
+            "evidence": "光从围栏外斜向场内，板影随摆动、停止、落地和重新举起变化；05场向后退不能追上随身移动的影子，伸臂向光源方向才覆盖身体，方向一致。开口挂钩01场建立，03场主动脱钩后争拉导致掉落。前期让缝与伸爪未被回应，04场主动送回尾圈的具体帮助推动短墩邀请共同撑牌；合作仍付出举牌与调整坐姿的劳动。精确遮盖范围、尾圈支肘需预演，文字未证明存在物理硬矛盾。"
+          },
+          "ending_setup": {
+            "passed": true,
+            "evidence": "睡眠习惯、尾圈、扫鼻和举牌疲劳均已出现；终场用轻推鼻子解决尾巴被压，牌仍稳定，既未解除物理代价也未撤销合作。"
+          }
+        }
+      }
+    ],
+    "hard_failures": [],
+    "adjudications": [],
+    "disagreements": []
+  }
+}

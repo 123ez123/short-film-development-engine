@@ -1,0 +1,7 @@
+{
+  "references/development-research.md": "b7ba0da6a6bb21821ffc848c33aad4d757cb39c7b1da558d178bf3f1a3e2a185",
+  "references/short-film-case-library_v1.0.yaml": "39c620bd5094e82b48012f13b3b4a281295baf9c592701197ca51802c047326f",
+  "references/story-quality-gates.md": "4e65479adc5f6ebaa691fd6d3a72cb68d13f685c81624ef0899456adba81ea4c",
+  "SKILL.md": "69bc3b4aebb5745b459feff969f8ba74041e0faa76c5c8324069ab8eded4e22e",
+  "tools/query_case_library.py": "6c31bac6cd0af395e9ad6b171b3c9f4917d768496ff4a788fe65a6184db297ec"
+}

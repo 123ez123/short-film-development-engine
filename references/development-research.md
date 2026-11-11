@@ -22,6 +22,10 @@ Scriptnotes 第279期区分可完成的外部目标与内在欲望，提醒作�
 
 John August在《How to write a scene》中建议先确认场景必须完成什么，尝试删去场景判断损失，并在正式写作前想象具体动作、形成简略版本。项目将此用于检查连续段落是否改变局面，以及对依赖空间的动作做文字或草图预演。喜剧重复和余韵仍以实际观看效果判断，不把每场都增加危险当成通则。[How to write a scene](https://johnaugust.com/2007/write-scene)
 
+## 角色知识与信息分享的动机
+
+Scriptnotes第641期区分作者、角色与观众所知，提醒作者核对信息获得的机会，避免无理由的信息倾倒或扣留；第632期讨论观众因人物说谎而追问其动机，以及线索如何产生好奇。项目据此核对每个关键人物的信息策略及接收者的既有知识。将内部审读拆为两个独立角色是针对本项目遗漏的工程试验，并非这些来源提出的AI流程。[Scriptnotes 641 — What Characters Know](https://johnaugust.com/2024/scriptnotes-episode-641-what-characters-know-transcript)、[Scriptnotes 632 — Mystery and Suspense](https://johnaugust.com/2024/scriptnotes-episode-632-mystery-and-suspense-transcript)
+
 ## 适用边界
 
 来源支持开发方法，未验证本项目的评分阈值。85 分与连续三轮规则是本次工程验收约定。真实观众反应、职业买家判断和影片制作效果均需对应实践证据。
