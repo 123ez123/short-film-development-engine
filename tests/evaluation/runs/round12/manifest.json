@@ -1,0 +1,136 @@
+{
+  "schema_version": 1,
+  "kind": "candidate",
+  "round": 12,
+  "version": {
+    "path": "version.json",
+    "sha256": "63f98477d325be39f634f4bb39890e16cd82faad7366520a77113aee3c36d0d4"
+  },
+  "stories": [
+    {
+      "id": "T24",
+      "path": "stories/T24.md",
+      "sha256": "11f250785349cd349dacd87397b3003ae26e90b142626dab25aa06cb28e1be0a",
+      "brief": {
+        "path": "T24-brief.md",
+        "sha256": "9de8765aeed6edbbbf803b1ad232615152ffd5616f5ee59fd03ee88ff1a9186d"
+      }
+    },
+    {
+      "id": "T25",
+      "path": "stories/T25.md",
+      "sha256": "16aed6bcf6ed051b69ecbd608bedb8ba3c6e387f94a91a890d4742307551eef0",
+      "brief": {
+        "path": "T25-brief.md",
+        "sha256": "8138e686eb32c9ad2bf3636d86cf156582827428613f8edf908491f1022724c9"
+      }
+    }
+  ],
+  "reviews": [
+    {
+      "role": "screenwriting",
+      "path": "reviews/script.json",
+      "sha256": "fcb5bdaa6d129d8ab3bf467deb68af10f8a84f6322634e6c38de14329e01c8ee"
+    },
+    {
+      "role": "direction_audience",
+      "path": "reviews/direct.json",
+      "sha256": "753f318ead2f47693a6471ffc132cb75a969b609cedff57dcceb2596671f12db"
+    },
+    {
+      "role": "development_production",
+      "path": "reviews/produce.json",
+      "sha256": "9c4142e02360581cc904985969a84e662272f5f01353b6232e0385890c460cb2"
+    }
+  ],
+  "lead": {
+    "name": "root",
+    "constraints": [
+      {
+        "story_id": "T24",
+        "checks": {
+          "runtime": {
+            "passed": true,
+            "evidence": "六个连续段落包含实际电话核验、取出并锁回包、手机单领的第二次开包、遮挡与画面验证、对峙和发送记录。对白与连续动作可组织6—8分钟；作者估计6分20秒—7分20秒，未排练或实拍计时。"
+          },
+          "characters": {
+            "passed": true,
+            "evidence": "仅临时寄存员许禾与来领包的男人出镜发言。方雯只作为登记姓名与未接电话的联系人，没有到场或画外揭底。"
+          },
+          "locations": {
+            "passed": true,
+            "evidence": "全部在同一寄存处；取包、检查台、柜台和门口均为同一场地内部位置。实体侧墙明确隔开男人视线与检查台。"
+          },
+          "medium": {
+            "passed": true,
+            "evidence": "真人悬疑依靠物品位置、目光、隔墙、手机本地预览及接收画面对照。设备与视角需实物验证，文本不宣称某款手机锁屏恢复通话已实测；不依赖大规模效果。"
+          },
+          "prohibitions": {
+            "passed": true,
+            "evidence": "无尸体、炸弹、梦境、精神疾病解释、第三人到场揭底或突然权威裁决。电话未接、授权未提供、等待与离开实际发生；没有替人物断定所有权或关系真相。"
+          },
+          "complete_script": {
+            "passed": true,
+            "evidence": "01—06包含完整动作、对白、核验受阻、错误例外、发现偷拍装置、以自己的违规记录作代价发送消息及归位结尾，非仅梗概。"
+          },
+          "originality": {
+            "passed": true,
+            "evidence": "失物认领与监控属于通用悬疑素材；只知包内不知外观、墙后指挥移动物品、白板遮挡与寄存员承认自身违规形成具体链条。未见可举证的标志性复刻；未做全网权利核查。"
+          },
+          "causality": {
+            "passed": true,
+            "evidence": "男人知道登记信息但不能完成电话授权；由整个包改为只要手机，使用密码和独立值班愿望争取许禾再次开包。隔墙后的即时位置指令与白板遮挡引出镜头，充电宝随装置取出。发现后用她擅自拆验的事实施压，她发送自己的签字记录承担代价；双方选择均有正文依据。"
+          },
+          "ending_setup": {
+            "passed": true,
+            "evidence": "01预填本班异常无并申请独立夜班，05划掉无并签名，连同装置发给原登记号码。外观空白与密码正确始终分开，06归档的空白外观栏回收最初疑点；无新的揭底角色或能力。"
+          }
+        }
+      },
+      {
+        "story_id": "T25",
+        "checks": {
+          "runtime": {
+            "passed": true,
+            "evidence": "七个场段含试纸规则演示、合照、独演被打断、独操双偶失败、收拾时间省略、区外剪腕及一次正式独演。约十分钟故事时间与5—7分钟银幕时间通过06:25到03:08的省略区分；作者估计5分40秒，未做动态预演。"
+          },
+          "characters": {
+            "passed": true,
+            "evidence": "仅阿良与阿禾两名主要人物；两只小丑为明确由背杆操纵的道具，不具独立人格或行动能力，没有第三人。"
+          },
+          "locations": {
+            "passed": true,
+            "evidence": "工作台与经门洞相邻的影幕区两处；幕前手机和幕后操偶带同属影幕区，始终没有第三地点。"
+          },
+          "medium": {
+            "passed": true,
+            "evidence": "二维动画可用平面纸偶、真人物轮廓及投影层次表现纸桥、琥珀区域和手的脱落。普通光源距离控制影子大小，不构成第二项异常；双杆操作和投影仍待预演。"
+          },
+          "prohibitions": {
+            "passed": true,
+            "evidence": "无死亡、失忆、梦境、无限回溯或高潮临时新增能力。唯一缓断机制由试刀纸先展示：同处再夹不续期、换手不重置、区内不能即时剪、区外可剪、到期原线断。"
+          },
+          "complete_script": {
+            "passed": true,
+            "evidence": "01—07包含完整对白、操偶行动、明确拍摄约定、约定失守、替代方案、剪腕选择、交杆和原剪口兑现，非仅概念或节拍。"
+          },
+          "originality": {
+            "passed": true,
+            "evidence": "纸偶相牵及拆伙告别是可识别母题；延后剪断、单人节目被旧动作接管、手影替代、剪己方袖口与定时旧剪口组合有具体展开。未见可举证的特定作品标志性复制，原创判断不等于版权清查。"
+          },
+          "causality": {
+            "passed": true,
+            "evidence": "阿禾同意先合照后立刻拍自己的；阿良借相连纸手顺手恢复旧节目，导致她撤回配合、实际等待并保存手影成片。收架使他看见当前承诺落空，选择剪自己区外袖口以提前交还独立纸偶。等待仍可行，此为自愿关系选择而非技术唯一解；其情绪说服力交给独立评分，不冒充已验证共识。"
+          },
+          "ending_setup": {
+            "passed": true,
+            "evidence": "开场已演示区外即时剪与区内到期断；05明确尖帽放回软垫，阿禾拿短辫及额外手，阿良退到门洞。末尾仍沿原纸桥红线断，手落在幕后，未取消计时或复原纸偶；阿禾自己倒退登台与放大投影完成自己的节目。"
+          }
+        }
+      }
+    ],
+    "hard_failures": [],
+    "adjudications": [],
+    "disagreements": []
+  }
+}
