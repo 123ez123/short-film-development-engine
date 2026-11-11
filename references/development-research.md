@@ -18,6 +18,10 @@ John August 与 Craig Mazin 在 Scriptnotes 第309期讨论因果、巧合和故
 
 Scriptnotes 第279期区分可完成的外部目标与内在欲望，提醒作者不要把情节任务当作心理驱动力，并让欲望在过程中持续可见。第655期讨论人物在具体场景中的诉求、个人赌注及不同冲突形式。项目据此在关键转向前核对既有欲望、当下触发和新选择的代价；这不要求把人物逼到没有其他选项，也不把轻喜剧统一改成生死危机。[Scriptnotes 279 — What Do They Want?](https://johnaugust.com/2016/scriptnotes-ep-279-what-do-they-want-transcript)、[Scriptnotes 655 — Conflict and Stakes Compendium](https://johnaugust.com/2024/scriptnotes-episode-655-conflict-and-stakes-compendium-transcript)
 
+## 场景取舍与动作预演
+
+John August在《How to write a scene》中建议先确认场景必须完成什么，尝试删去场景判断损失，并在正式写作前想象具体动作、形成简略版本。项目将此用于检查连续段落是否改变局面，以及对依赖空间的动作做文字或草图预演。喜剧重复和余韵仍以实际观看效果判断，不把每场都增加危险当成通则。[How to write a scene](https://johnaugust.com/2007/write-scene)
+
 ## 适用边界
 
 来源支持开发方法，未验证本项目的评分阈值。85 分与连续三轮规则是本次工程验收约定。真实观众反应、职业买家判断和影片制作效果均需对应实践证据。

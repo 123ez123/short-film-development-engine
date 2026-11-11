@@ -1,0 +1,30 @@
+{
+  "name": "root",
+  "constraints": [
+    {"story_id": "T10", "checks": {
+      "runtime": {"passed": true, "evidence": "六段展示立门失败、侧搬可行、争领路与沟通、敲击训练、实际通过及交接，作者估5分12秒，4—6分钟范围可成立；动作预演尚未执行。"},
+      "characters": {"passed": true, "evidence": "阿高、小满两名搬运工，无第三角色。"},
+      "locations": {"passed": true, "evidence": "排练室与紧邻搬运走廊两个区域，门洞为共同边界。"},
+      "medium": {"passed": true, "evidence": "无对白二维动画，以比例、身体姿态与敲击声音完成叙事；卷尺只显示长度关系，无可读文字说明。"},
+      "prohibitions": {"passed": true, "evidence": "门未砸碎，人物和门未缩放，无魔法；侧立纵向通过的普通办法在02场明确成功。"},
+      "complete_script": {"passed": true, "evidence": "01—06场完整任务、关系冲突、可执行信号与送入支架的结果。"},
+      "originality": {"passed": true, "evidence": "普通搬门与高矮搭档是常见机制，帽子、领头权、回传敲击和脚尖步态形成具体联动；有限核查未见标志性复刻。"},
+      "causality": {"passed": true, "evidence": "卷尺排除门面水平，侧立已能过门；阿高为领头换位后帽子、低头和遮挡使手势失效；小满建立且测试敲击信号，阿高接受后端位置仍须自己低姿过门。无隐藏的新物理能力解困。"},
+      "ending_setup": {"passed": true, "evidence": "软垫支架01场可见，毯子开场交给小满、结束还给阿高；脚尖动作与帽顶敲门均从前场延续，交接与击掌保持两人行动。"}
+    }},
+    {"story_id": "T11", "checks": {
+      "runtime": {"passed": true, "evidence": "六场打包、合抬、包盆、分配协商与掷币后搬运，动作和对白可支撑6—8分钟；作者估6分35秒，未演员排演。"},
+      "characters": {"passed": true, "evidence": "成年兄妹陈川、陈宁两人，房东仅为一句说明，没有第三人表演或调停。"},
+      "locations": {"passed": true, "evidence": "公寓客厅与门内连续空间，结尾从室内门口看两人离开，无新场景转换。"},
+      "medium": {"passed": true, "evidence": "真人关系剧情，橡皮树、纸箱、搬运带与平板车均可实际调度，盆重和门框须排演。"},
+      "prohibitions": {"passed": true, "evidence": "无死亡、疾病、第三人裁决或亲情演说，双方靠具体整理动作及短句表达。"},
+      "complete_script": {"passed": true, "evidence": "归属争执、实际空间安排、替代办法、同意分配和履行结果均完整进入六场正文。"},
+      "originality": {"passed": true, "evidence": "分物与掷币为通用机制；新居桌位、房东用品、空盆误记和输后重新穿结扣组成此对兄妹的具体差异。有限核查未见标志性复刻。"},
+      "causality": {"passed": true, "evidence": "双方都能放植物，不能靠房屋大小替人物决定；轮养因搬运负担及分清的约定被拒。妹妹提出硬币后先看见哥哥特定愿望和新居所有物差别，仍可撤回却主动清场继续，随后承担输掉植物并协助搬运的结果。偶然只决定已接受分配的归属，未替代她是否认账的选择。"},
+      "ending_setup": {"passed": true, "evidence": "01场布带和平板车、02场散篮底先建立；结尾过门仍要配合，妹妹迟迟不松叶子承接照料与计划的新居空位，双方分离保持已确定的归属。"}
+    }}
+  ],
+  "hard_failures": [],
+  "adjudications": [],
+  "disagreements": []
+}

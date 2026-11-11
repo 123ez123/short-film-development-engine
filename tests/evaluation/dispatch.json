@@ -72,6 +72,22 @@
         "T08": "/root/writer_t08_v17/reader_t08_v17",
         "T09": "/root/writer_t09_v17/reader_t09_v17"
       }
+    },
+    "round05": {
+      "generation_commit": "b9c5826",
+      "writers": {
+        "T10": "/root/writer_t10_v18",
+        "T11": "/root/writer_t11_v18"
+      },
+      "reviewers": {
+        "screenwriting": "/root/judge_p06_script",
+        "direction_audience": "/root/judge_p06_direct",
+        "development_production": "/root/judge_p06_produce"
+      },
+      "internal_readers": {
+        "T10": "/root/writer_t10_v18/reader_t10",
+        "T11": "/root/writer_t11_v18/reader_t11"
+      }
     }
   },
   "diagnostics": {
