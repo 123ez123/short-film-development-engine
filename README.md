@@ -57,7 +57,7 @@ short-film-development-engine-v1.2/
 
 ## 安装
 
-将整个目录作为一个 Skill 保留：
+将运行文件放在一个 Skill 目录中：
 
 ```text
 <你的 skills 目录>/short-film-development-engine/
@@ -67,8 +67,13 @@ short-film-development-engine-v1.2/
 
 ```text
 SKILL.md
-references/short-film-case-library_v1.0.yaml
+references/
+tools/query_case_library.py
+tests/evaluation/iteration-plan.md
+tests/evaluation/rubric.md
 ```
+
+案例检索工具依赖Python与PyYAML，使用 `python -m pip install -r requirements.txt` 安装声明的依赖。本次验证环境为Python 3.14.5、PyYAML 6.0.3。完整仓库还包含测试与原始证据，`tests/evaluation/runs/` 和 `diagnostics/` 用于审计，安装时放在Skill目录之外，避免历史快照被发现为额外Skill。
 
 ## 案例库检索
 
