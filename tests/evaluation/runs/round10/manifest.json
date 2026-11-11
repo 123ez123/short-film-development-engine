@@ -1,0 +1,136 @@
+{
+  "schema_version": 1,
+  "kind": "candidate",
+  "round": 10,
+  "version": {
+    "path": "version.json",
+    "sha256": "25be92d028ba68fafa48c6a2102fafed04691cae1e41e22f860eea18d50602f9"
+  },
+  "stories": [
+    {
+      "id": "T20",
+      "path": "stories/T20.md",
+      "sha256": "8970a9d07ed53f2d08b4d033f672051e491cbfc931fd10f540e5fd602e147232",
+      "brief": {
+        "path": "T20-brief.md",
+        "sha256": "68d9b1f3953a6d22bac13d598077992340f20c6ef6e42564685b4de639ccd0b2"
+      }
+    },
+    {
+      "id": "T21",
+      "path": "stories/T21.md",
+      "sha256": "51c7a60732e502dba19ac3b6323b109259ad5d1e25cc4c8e3fe2b3054d5b9c5e",
+      "brief": {
+        "path": "T21-brief.md",
+        "sha256": "3cdf6ab84c40320e94c7dfc6c8b93705ddd815d5b3ac22e68659c26b5c22ee3f"
+      }
+    }
+  ],
+  "reviews": [
+    {
+      "role": "screenwriting",
+      "path": "reviews/script.json",
+      "sha256": "d46ed9055e250ee4ef7ffe016d2c9563bdf305b488220d91f7ad7f50cfd8c18f"
+    },
+    {
+      "role": "direction_audience",
+      "path": "reviews/direct.json",
+      "sha256": "e8593b763b5643e74e4deb9bdcbccee4f106228017f970246b719c6711fff194"
+    },
+    {
+      "role": "development_production",
+      "path": "reviews/produce.json",
+      "sha256": "68d5d863b11e7e8d62dac0ea33c9aff645d4eea393227599e1af14b2e8c73a67"
+    }
+  ],
+  "lead": {
+    "name": "root",
+    "constraints": [
+      {
+        "story_id": "T20",
+        "checks": {
+          "runtime": {
+            "passed": true,
+            "evidence": "六场用“稍后”省略部分进食，故事内二十分钟不等于银幕时长；握手、摆饭、互相试探、打包、坦白与共同进食预计可组织为6—8分钟，尚未演员桌读计时。"
+          },
+          "characters": {
+            "passed": true,
+            "evidence": "陈越与江沅两名主要角色；只有远处散步脚步环境声，无第三人助攻。"
+          },
+          "locations": {
+            "passed": true,
+            "evidence": "所有动作在同一公园公共野餐桌及紧邻步道，符合单一低成本公共空间。"
+          },
+          "medium": {
+            "passed": true,
+            "evidence": "真人爱情喜剧，通过餐具、饭盒、手机计时器、手写卡和两人表演推进；无需特效或危险动作，食物余量和口齿需排练管理。"
+          },
+          "prohibitions": {
+            "passed": true,
+            "evidence": "无第三人、求婚、悲惨身世或严重事故；普通直接沟通始终可用，最后明确说愿意继续而不是靠外来事件取消离开。"
+          },
+          "complete_script": {
+            "passed": true,
+            "evidence": "01—06场完整初见、过度服务与参与需求、退场计时暴露、用食物挽留失败、明确表态与新的共同相处方式。"
+          },
+          "originality": {
+            "passed": true,
+            "evidence": "首次约会和退场借口为常见情境，左手握手、四盒食物、用打包堵住含蓄挽留、纸巾天鹅及手指信号构成具体喜剧链。有限阅读核查未见可举证复刻，非全面版权排查。"
+          },
+          "causality": {
+            "passed": true,
+            "evidence": "江沅先声明六点有事，04场只承认计时器是自己设的，陈越仍按期限收拾有信息依据；食物与茶借口被各自转成外带后，她才明确承认没有其他安排并主动留下。陈越照顾得熟练却未参与进食，递筷子、制止换茶和换座回应江沅希望他一起相处的期待；他承认准备时间但明确不要求以此换取留下。自设退出办法、双方即时目标与不愿暴露的尴尬均在正文。"
+          },
+          "ending_setup": {
+            "passed": true,
+            "evidence": "香菜、天鹅可用、手指误解、卡片第三条和避免询问下次均提前建立；结尾两人实际共同吃饭、明确手指含义并把天鹅展开使用，新的相处状态回收关系期待。"
+          }
+        }
+      },
+      {
+        "story_id": "T21",
+        "checks": {
+          "runtime": {
+            "passed": true,
+            "evidence": "四段连续动作从小把戏、摆桌与溅污、遮掩失败到事故和余波，作者预计3分45秒，3—5分钟可组织；停顿与物体运动仍需动画预演计时。"
+          },
+          "characters": {
+            "passed": true,
+            "evidence": "小林与老周两名主要角色，餐馆内无第三人进入或援助。"
+          },
+          "locations": {
+            "passed": true,
+            "evidence": "餐区与相邻敞开备餐口，汤盆和表演杯往返均在既有空间。"
+          },
+          "medium": {
+            "passed": true,
+            "evidence": "无对白二维黑色喜剧，靠表情、手势、布卷、餐具移动及声响推进，无文字说明或内心旁白。"
+          },
+          "prohibitions": {
+            "passed": true,
+            "evidence": "无死亡、魔法、救兵或道德字幕；代价为咖啡洒落、餐具破损、体面失去及共餐落空。"
+          },
+          "complete_script": {
+            "passed": true,
+            "evidence": "01—04场建立能力展示与认可、小失误、逐级掩盖、失败已现后的继续逞强、原污迹暴露与物质后果。"
+          },
+          "originality": {
+            "passed": true,
+            "evidence": "抽桌布是常见视觉喜剧动作，本稿用先成功抽小餐巾、藏污压脚、以表演掩盖、布兜负担和独自喝汤串成具体后果。有限核查未见可举证标志性复刻，不代表全量作品检索。"
+          },
+          "causality": {
+            "passed": true,
+            "evidence": "小林可停止、抬脚放布或交给老周，正文展示这些办法并以拒交、缠紧布角和继续成功姿势支持逞强。老周持续护物并先移走汤盆，不是突然配合危险表演。正式稿明确近小林的两桌脚抵鞋阻停、拉力使对面压布脚抬起，布才脱开；咖啡杯先翻入布兜再滚落，漏下液体使鞋打滑。双碗碰裂、原擦痕与湿餐巾的状态连续。精确摩擦与重心需动态试摆，文本未证明物理硬矛盾。"
+          },
+          "ending_setup": {
+            "passed": true,
+            "evidence": "初始拍肩认可与老周反复邀坐建立不同期待；终场小林仍举布兜、老周用开场表演杯独自喝汤，原小印暴露和实际损失均保留，没有突然宽解取消后果。"
+          }
+        }
+      }
+    ],
+    "hard_failures": [],
+    "adjudications": [],
+    "disagreements": []
+  }
+}
