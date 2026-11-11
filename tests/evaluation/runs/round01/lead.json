@@ -1,0 +1,30 @@
+{
+  "name": "root",
+  "constraints": [
+    {"story_id": "T01", "checks": {
+      "runtime": {"passed": true, "evidence": "六场进店、两次拍摄、角色互换、第三次拍摄与选片，动作对白可支撑6—8分钟，尚无真人计时。"},
+      "characters": {"passed": true, "evidence": "江师傅与唐小波两名主要角色。"},
+      "locations": {"passed": true, "evidence": "同一个照相馆内门口、柜台与拍摄区。"},
+      "medium": {"passed": true, "evidence": "真人表演、相机屏幕、快门线等常规实拍动作。"},
+      "prohibitions": {"passed": true, "evidence": "无死亡疾病、假身份反转和主题收尾演讲。"},
+      "complete_script": {"passed": true, "evidence": "01—06场完整场景动作对白，最终通过工牌照片朝向和小玩笑收尾。"},
+      "originality": {"passed": true, "evidence": "只熨正面衬衫、磕齐照片、快门线权力转移具具体生活细节，有限核查未见标志性复刻。"},
+      "causality": {"passed": true, "evidence": "过度指令造成不自然照片→旧照片揭露客人惯性迁就→换位拍摄→客人决定快门时机。双方选择改变下一步。"},
+      "ending_setup": {"passed": true, "evidence": "02场建立快门线功能与控制权，04—05场转移用途，06场工牌与姿态笑点回收先前动作。"}
+    }},
+    {"story_id": "T02", "checks": {
+      "runtime": {"passed": true, "evidence": "五场停机、确认归属、发现刀、谈判、开锁取物与最终选择可支撑5—7分钟，约6分钟为文本估算。"},
+      "characters": {"passed": true, "evidence": "仅维修工邹萍与陈川两名成年出镜角色。"},
+      "locations": {"passed": true, "evidence": "全程自助洗衣店内部，门外雨景通过玻璃呈现。"},
+      "medium": {"passed": true, "evidence": "可控店景、道具锁链、手机、工具与演员动作适合低成本真人悬疑。"},
+      "prohibitions": {"passed": true, "evidence": "无超自然、梦境、警方解围或第三人突然到场；手机和回家纠纷只是画外背景。"},
+      "complete_script": {"passed": true, "evidence": "01—05场完整行动对白，悬念揭示后有独立的开门行动与人物最终选择。"},
+      "originality": {"passed": true, "evidence": "湿外套、主动断钥、自我限制与维修工边界构成具体情境，有限核查未发现标志性复刻。"},
+      "causality": {"passed": true, "evidence": "破钥匹配证明主动上锁，车钥与刀揭示风险，替代叫车和借电话均进入场景后才同意取物。"},
+      "ending_setup": {"passed": true, "evidence": "断线钳在01场可见，钢盘用于维修零件，叫车在03场已提出；最终重新选择此前拒绝的普通办法。"}
+    }}
+  ],
+  "hard_failures": [],
+  "adjudications": [],
+  "disagreements": []
+}

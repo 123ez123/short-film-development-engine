@@ -1,1 +1,2 @@
 tests/evaluation/runs/** -text
+tests/evaluation/diagnostics/** -text
