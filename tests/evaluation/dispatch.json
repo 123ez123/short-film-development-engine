@@ -186,6 +186,28 @@
           "B": "/root/writer_t21_v22/t21_reader_b"
         }
       }
+    },
+    "round11": {
+      "generation_commit": "678ff6c",
+      "writers": {
+        "T22": "/root/writer_t22_v23",
+        "T23": "/root/writer_t23_v23"
+      },
+      "reviewers": {
+        "screenwriting": "/root/judge_p12_script",
+        "direction_audience": "/root/judge_p12_direct",
+        "development_production": "/root/judge_p12_produce"
+      },
+      "internal_readers": {
+        "T22": {
+          "A": "/root/writer_t22_v23/reader_a",
+          "B": "/root/writer_t22_v23/reader_b"
+        },
+        "T23": {
+          "A": "/root/writer_t23_v23/reader_a",
+          "B": "/root/writer_t23_v23/reader_b"
+        }
+      }
     }
   },
   "diagnostics": {
