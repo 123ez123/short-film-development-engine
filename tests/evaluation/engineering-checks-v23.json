@@ -1,0 +1,36 @@
+{
+  "source_commit": "678ff6c20ae4c385107d3ba08254aa1810ef7988",
+  "date": "2026-11-12",
+  "commands": [
+    "PYTHONUTF8=1 python -m unittest discover -s tests -p 'test_*.py' -q",
+    "PYTHONUTF8=1 python tests/validate_library.py",
+    "PYTHONUTF8=1 python <skill-creator>/scripts/quick_validate.py ."
+  ],
+  "standard_checks": {
+    "exit_code": 0,
+    "output": "----------------------------------------------------------------------\r\nRan 33 tests in 4.552s\r\n\r\nOK\r\nPASS: YAML解析成功\r\nPASS: 20 个案例，ID唯一\r\nPASS: 真人 10，动画 10\r\nPASS: 主发动机覆盖 12 类：{'E01': 2, 'E02': 1, 'E03': 3, 'E04': 1, 'E05': 2, 'E06': 5, 'E07': 1, 'E08': 1, 'E09': 1, 'E10': 1, 'E11': 1, 'E13': 1}\r\nPASS: 媒介分布：{'live_action_vfx': 1, 'live_action_makeup_vfx': 1, 'live_action_horror': 1, 'live_action_drama': 5, 'live_action_dance': 1, 'live_action_comedy': 1, '3d_animation': 7, '2d_animation': 2, 'stop_motion_animation': 1}\r\nPASS: 必填字段、来源、可复用原则和不可复制边界完整\r\nSkill is valid!\r\n"
+  },
+  "archive_audit": {
+    "passed": true,
+    "snapshots": 11,
+    "runtime_files": 53,
+    "final_stories": 22,
+    "initial_drafts": 6,
+    "git_evidence_blobs": 239
+  },
+  "additional_dao_check": {
+    "exit_code": 1,
+    "output": [
+      "Unexpected frontmatter field(s): language, metadata, version",
+      "SKILL.md body must be 500 lines or fewer; move details into linked references",
+      "Missing section group: workflow/process",
+      "Missing section group: boundaries/anti-patterns",
+      "Missing section group: quality/validation",
+      "Reference not linked from SKILL.md: references\\development-research.md",
+      "Reference not linked from SKILL.md: references\\story-quality-gates.md"
+    ],
+    "interpretation": "该附加启发式检查未通过，不能声称所有检查通过。其简化frontmatter解析将标准嵌套metadata识别成顶层字段，固定标题词未识别现有中文分阶段内容，链接检查要求入口含反引号包裹的路径字面量，未识别已有Markdown链接及间接研究链接。标准Skill校验通过。入口超过500行是真实的维护与上下文成本，保留为已知限制；本轮按用户既有仓库结构做最小行为修订，不为满足另一套脚手架约定在冻结测试中途重写整个入口。",
+    "blocking_for_agreed_story_gate": false
+  },
+  "scope": "工程与归档核验，不代表故事质量验收；当前第11轮生成中，连续通过0/3。归档核验覆盖基线与第1—10轮。"
+}
