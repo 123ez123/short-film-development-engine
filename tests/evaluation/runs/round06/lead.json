@@ -1,0 +1,30 @@
+{
+  "name": "root",
+  "constraints": [
+    {"story_id": "T12", "checks": {
+      "runtime": {"passed": true, "evidence": "六场能力演示、修补方案冲突、覆盖旧样、手工修补和四步试舞，5—7分钟二维短片可成立；修补等待通过叠化压缩，实际节奏尚待animatic。"},
+      "characters": {"passed": true, "evidence": "陈师傅与邱姐两名主要角色，无第三名声演。"},
+      "locations": {"passed": true, "evidence": "同一修鞋店，出店扫描在店内看门框完成，无外部场景。"},
+      "medium": {"passed": true, "evidence": "二维动画科幻关系片，用屏幕双格、扫描光和鞋体变化表现恢复，手工劳动及四步关系戏可视。"},
+      "prohibitions": {"passed": true, "evidence": "无死亡、失忆、梦境或第二种神奇能力。结局手工修补已于03场提出，不依赖能力临时变强。"},
+      "complete_script": {"passed": true, "evidence": "01—06场完整任务、两人具体关系、拒绝覆盖磨损、主动改变记录、修补及共同报名。"},
+      "originality": {"passed": true, "evidence": "鞋尖舞步失误、修鞋者掩饰新衬衫与双杯、恢复整鞋的边界和手缝偏针共同构成关系；有限核查未见标志性复刻。"},
+      "causality": {"passed": true, "evidence": "01/03场两次恢复均不刷新上次出店样本；02场展示唯一旧样与全鞋恢复，遮挡测试失败；04场先说明代价，再以鞋完整出门覆盖为破损态，收回不更新；06场出店再次写入修补后的状态。顾客能离开并实际准备离开，修鞋者此前双杯、新衣和独练支持其留下她的愿望，手工修补和主动试舞分阶段兑现转向。"},
+      "ending_setup": {"passed": true, "evidence": "报名卡、四步失败、门框扫描和磨损早已建立；最后保留新线与旧磨损的样本来自既有规则，未撤销有代价的选择。"}
+    }},
+    {"story_id": "T13", "checks": {
+      "runtime": {"passed": true, "evidence": "六场搬离争执、断电回声、核查与离开、受困、剪带救援及关门，预计6分45秒，在6—8分钟范围；未做演员计时。"},
+      "characters": {"passed": true, "evidence": "陆青、贺宁两人；墙内声音重放二人自身话语与动作声，无第三出镜角色。"},
+      "locations": {"passed": true, "evidence": "同一出租屋客厅、卧室门口和入户门，结尾始终从屋内看门外，未切换外景。"},
+      "medium": {"passed": true, "evidence": "真人低成本恐怖，以声音重放、墙纸小幅形变和隐藏牵拉完成，布带与身体接触需可控道具及现场排练。"},
+      "prohibitions": {"passed": true, "evidence": "没有梦境、精神疾病解释、高科技揭底或外人救援；源头保持未知，已展示效果可追踪。"},
+      "complete_script": {"passed": true, "evidence": "01—06场完整关系冲突、异象、实际退出、事故受困、主动返身救援与保留余威的终场。"},
+      "originality": {"passed": true, "evidence": "闹鬼房屋为常见类型，重放搬离时的相互责备及拒绝再返屋形成具体声音结构。有限核查未见标志性复刻。"},
+      "causality": {"passed": true, "evidence": "重新送电、检查手机和换位置听声均在02场实际执行，03场决定离开并放弃散纸。胶带先被墙牵入，04场同类接触牵住包带，脱带办法受短圈限制。05场剪刀在01场及03场掉落已有定位，贺宁从安全门外主动返回，保持可见陆青并沿相对一侧取剪刀救人；不是必须留屋才让剧情发生。"},
+      "ending_setup": {"passed": true, "evidence": "剪刀、包带、门与墙的关系提前出现；结尾两人握手确认彼此已出门，旧话仍从墙传出，呼应开场最后一趟并保留未知源头，未用新规则救援。"}
+    }}
+  ],
+  "hard_failures": [],
+  "adjudications": [],
+  "disagreements": []
+}
