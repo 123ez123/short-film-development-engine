@@ -26,6 +26,10 @@ John August在《How to write a scene》中建议先确认场景必须完成什�
 
 Scriptnotes第641期区分作者、角色与观众所知，提醒作者核对信息获得的机会，避免无理由的信息倾倒或扣留；第632期讨论观众因人物说谎而追问其动机，以及线索如何产生好奇。项目据此核对每个关键人物的信息策略及接收者的既有知识。将内部审读拆为两个独立角色是针对本项目遗漏的工程试验，并非这些来源提出的AI流程。[Scriptnotes 641 — What Characters Know](https://johnaugust.com/2024/scriptnotes-episode-641-what-characters-know-transcript)、[Scriptnotes 632 — Mystery and Suspense](https://johnaugust.com/2024/scriptnotes-episode-632-mystery-and-suspense-transcript)
 
+## 喜剧方式与观众预期
+
+Scriptnotes第714期强调开场通过与人物相关的具体喜剧事件建立基调，读者会据此期待后续体验；第733期讨论关系场景、变化与收束，也指出开头应让观众理解作品夸张到什么程度。项目据此让概念试演和B读者分别定位开场、中段与高潮的实际类型事件，检查人物合理性之外的体验兑现。此三段核对是本项目针对测试失败的工程方法，不是来源规定的短片公式；不照搬舞台节目的段落比例，也不要求所有喜剧采用同一尺度。[Scriptnotes 714 — Three Page Challenge](https://johnaugust.com/2025/scriptnotes-episode-714-three-page-challenge-live-in-austin-2025-transcript)、[Scriptnotes 733 — Learning Comedy](https://johnaugust.com/2026/scriptnotes-episode-733-learning-comedy-transcript)
+
 ## 适用边界
 
 来源支持开发方法，未验证本项目的评分阈值。85 分与连续三轮规则是本次工程验收约定。真实观众反应、职业买家判断和影片制作效果均需对应实践证据。
