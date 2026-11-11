@@ -99,6 +99,8 @@ def print_text(cases: list[dict[str, Any]], compact: bool = True) -> None:
             print("不可复制边界：")
             for boundary in case.get("anti_copy_boundary", []):
                 print(f"  - {boundary}")
+        else:
+            print(yaml.safe_dump(case, allow_unicode=True, sort_keys=False, width=110))
 
 
 def main() -> int:

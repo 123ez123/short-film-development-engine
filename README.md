@@ -1,10 +1,12 @@
-# Short Film Development Engine v1.5
+# Short Film Development Engine v1.6
 
 一套面向3—15分钟真人、二维、三维、定格及AI写实短片的故事开发 Skill。
 
 v1.4 依据两篇独立生成故事及三方盲评，加入人物动机反测、普通解法铺垫、双人行动权和结尾精简检查。开发入口仍是 `SKILL.md`。当前运行记录见 `tests/evaluation/evolution-log.md`，验收计划和评分表见同目录。
 
 v1.5 根据首轮新题材中悬疑稿的失败，强化替代办法的真实排除、帮助者的风险动机、关键人和物的末态，以及被反复强调的线索回收。版本与语言字段已移至标准 `metadata` 区域。
+
+v1.6 修复完整案例的文本检索输出，并按实际媒介应用制作可行性检查。生成视频的限制只在对应制作方式下使用。
 
 ### 独立测试
 
@@ -67,6 +69,7 @@ short-film-development-engine-v1.2/
 
 ```text
 SKILL.md
+requirements.txt
 references/
 tools/query_case_library.py
 tests/evaluation/iteration-plan.md
