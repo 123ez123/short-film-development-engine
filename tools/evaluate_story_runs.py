@@ -21,7 +21,8 @@ Manifest schema (all paths relative to the manifest; hashes are SHA-256):
 
 There must be exactly two stories and three distinct reviewer roles. Review JSON
 uses tests/evaluation/rubric.md, optionally with score_evidence for all eight
-dimensions. Constraint keys are CHECKS below. Lead hard_failures entries have
+dimensions. Each dimension's evidence is nonempty text or a nonempty list of
+nonempty text entries. Constraint keys are CHECKS below. Lead hard_failures entries have
 story_id/problem/evidence. Each reviewer blocker or hard_failure requires one
 adjudication with story_id/reviewer_role/source/index/decision/reason/evidence;
 source is issues or hard_failures, index is zero-based, and decision is upheld
@@ -173,7 +174,13 @@ def validate_review(review: Any, role: str) -> dict[str, Any]:
         evidence = object_keys(review["score_evidence"], set(DIMENSIONS),
                                f"{label}.score_evidence")
         for key, value in evidence.items():
-            nonempty(value, f"{label}.score_evidence.{key}")
+            evidence_label = f"{label}.score_evidence.{key}"
+            if isinstance(value, list):
+                require(bool(value), f"{evidence_label}: expected a nonempty list")
+                for index, entry in enumerate(value):
+                    nonempty(entry, f"{evidence_label}[{index}]")
+            else:
+                nonempty(value, evidence_label)
     return review
 
 

@@ -362,6 +362,38 @@ class EvaluationTests(unittest.TestCase):
         self.update_review(run, 0, lambda d: d["reviews"][0]["score_evidence"].pop("ending"))
         self.assert_error(run, "missing keys")
 
+    def test_real_direction_review_evidence_lists_preserved_and_validated(self):
+        # B01's original list shape and scores from evaluation/blind/p01/direct.json;
+        # embed representative evidence so the regression has no external dependency.
+        evidence = {
+            "concept": [
+                "01—02场把分手后的最后清点具体化为一块不能再靠搭档挡住的裂口，‘我归还吗？’同时兑现魔术职业、喜剧和关系主题，入口清楚。",
+                "隐形配合者替台前人物补漏、以物件背面揭露关系的核心比喻较熟悉，吸引力主要来自执行。",
+            ],
+            "character": ["01场程悦抛环、藏花、拍正面；02场直接摆动陆川的手遮光，表现她把搭档当作习惯性便利，而非靠人物说明宣布缺点。"],
+            "causality": ["02场取回私人物品接物袋才暴露裂口，03场胶带粘不住绒面并带起绒毛，顺次迫使程悦放弃遮掩，物理过程可拍且有后果。"],
+            "emotion": ["02场‘我归还吗？’、03场胶带两头翘起再带出袖花、04场‘一人两毛五’，笑点都由当前工作和双方习惯产生，克制且适合表演。"],
+            "ending": ["04场高潮是程悦主动让背面被记录并接受押金待审，决定可见、后果具体，没有靠关系宣言替代行动。"],
+            "craft": ["幕布正反面、裂口透光、补丁厚薄、半截裤袋衬里，让关系信息成为摄影能捕捉的材料与动作。"],
+            "originality": ["接物袋拆下后露缝、绒布不吃胶带、裤袋补丁、五角硬币归入失物碟，都比抽象的‘旧物触情’具体。"],
+            "production": ["全片两名出镜角色，一个小剧场及幕布后区域；道具、工作灯和手机照片都易于控制。"],
+        }
+        run = self.make_run(1)
+        self.scores(run, 1, (8, 13, 18, 13, 13, 9, 7, 5))
+        self.update_review(run, 1, lambda d: d["reviews"][0].update(score_evidence=evidence))
+        review_path = run / "direction_audience.json"
+        before = review_path.read_bytes()
+        result = engine.evaluate_manifest(run / "manifest.json")
+        self.assertTrue(result["passed"])
+        self.assertEqual(result["stories"][0]["reviewer_totals"]["direction_audience"], 86)
+        self.assertEqual(review_path.read_bytes(), before)
+        for invalid in ([], [""], ["  "], ["valid", 1], ["valid", None], [["nested"]]):
+            with self.subTest(invalid=invalid):
+                self.update_review(run, 1, lambda d: d["reviews"][0]["score_evidence"].update(concept=invalid))
+                self.assert_error(run, "expected")
+        self.update_review(run, 1, lambda d: d["reviews"][0]["score_evidence"].update(concept="01—02场的单条证据仍有效"))
+        self.assertTrue(engine.evaluate_manifest(run / "manifest.json")["passed"])
+
     def test_unknown_and_missing_metadata_fail_closed(self):
         mutations = [lambda m: m.update(kind="unknown"),
                      lambda m: m.update(schema_version=2),
