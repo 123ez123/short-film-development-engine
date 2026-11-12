@@ -2,6 +2,8 @@
 
 一套面向3—15分钟真人、二维、三维、定格及AI写实短片的故事开发 Skill。
 
+v2.4 已按固定门槛完成连续三轮新题材测试：六篇正式稿、十八份独立角色评分全部通过。最后三轮的实际目标片长为3—8分钟，结论限于AI文本开发验收；真人观众、买家及实拍效果尚未验证。查看 [验收报告](tests/evaluation/acceptance-report.md)、[工程检查与已知限制](tests/evaluation/delivery-checks.json) 和 [完整原始证据](tests/evaluation/runs)。
+
 ## 快速使用
 
 按下文安装运行文件后，在支持 Skill 与子agent 的环境中调用 `short-film-development-engine`，提供题材、目标片长、媒介和制作限制。例如：
