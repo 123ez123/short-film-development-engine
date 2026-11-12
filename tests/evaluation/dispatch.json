@@ -252,6 +252,28 @@
           "B": "/root/writer_t27_v24/reader_b"
         }
       }
+    },
+    "round14": {
+      "generation_commit": "9b01e8a",
+      "writers": {
+        "T28": "/root/writer_t28_v24",
+        "T29": "/root/writer_t29_v24"
+      },
+      "reviewers": {
+        "screenwriting": "/root/judge_p15_script",
+        "direction_audience": "/root/judge_p15_direct",
+        "development_production": "/root/judge_p15_produce"
+      },
+      "internal_readers": {
+        "T28": {
+          "A": "/root/writer_t28_v24/reader_a_t28",
+          "B": "/root/writer_t28_v24/reader_b_t28"
+        },
+        "T29": {
+          "A": "/root/writer_t29_v24/reader_a",
+          "B": "/root/writer_t29_v24/reader_b"
+        }
+      }
     }
   },
   "diagnostics": {
